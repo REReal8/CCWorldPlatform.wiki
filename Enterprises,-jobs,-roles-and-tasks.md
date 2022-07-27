@@ -6,18 +6,30 @@ Within CCWorldPlatform we use the concepts of entetrprise, job, role and task. T
 
 
 
-## Enterpise
-An enterprise posts vacancies, that's called a Job.
 
-That job can be for different roles, depending on what needs to be done.
+## Enterpise (i.e. a Company)
+An enterprise offers services to other entities in the CCWorld.
 
-Often, of course, a role that belongs to the enterprise, but that is not necessary.
+A service can be
+* providing information (e.g. how much torches are stored in the silo)
+* doing things in the physical minecraft world (e.g. moving objects from one place to another)
 
-Depending on the role, the turtle may require a certain tool.
+An enterprise uses Jobs to implement it's services. 
 
-A task is something that needs to be done
+Typically a service request results in new things 
 
-An enterprise may have a list of tasks that must be performed, for which vacancies are posted 1 by 1
+
+An enterprise may have a list of tasks that must be performed, for which vacancies are posted 1 by 1.
+
+## Job
+
+A vacancy is an vacant (unfilled) job position within an enteprise.
+
+
+A job can be for different roles, depending on what needs to be done.
+
+Often a role belongs to the enterprise, but that is not necessary.
+
 
 But a task can also refer to an internal process in the turtle, what is the turtle at the end?
 
@@ -25,10 +37,11 @@ This often comes down to the same thing, of course, what an enterprise wants to 
 
 By the way, a vacancy can also be done without a task, then it is only processing information (read: processing messages)
 
-Synonym: Company
-
-## Job
-
 ## Role
+Depending on the role, a turtle may require a certain tool.
 
 ## Task
+A task is something that needs to be done in the physical minecraft world.
+
+## Message
+
