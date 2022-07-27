@@ -11,6 +11,14 @@ A service can be
 
 The enteprise implements these services by means of Jobs. 
 
+Examples of Enterprises:
+* Silo
+* Forest
+* Crafting Station
+* Construction Company
+* Transport Company
+* Energy Company
+
 ## Task
 A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
 
@@ -23,8 +31,6 @@ Typically a service request within an enteprise results in a list of things to b
 
 A Job can also be done without a Task, in that case it is only processing information (e.g. processing messages).
 
-
-
 ## Role
 A Role is a typical position played by a CC Turtle.
 
@@ -32,6 +38,13 @@ Depending on what needs to be done a Job has a different Role.
 
 A more technical wat way to see a Role is that it groups a set of related Tasks.
 
-Often a role belongs to the enterprise, but that is not necessary.
+Often a role belongs to a specific enterprise (like a forester belonging to a forest), but that is not necessary.
 
 Depending on the role, a Turtle may require a certain tool.
+
+Examples of Roles
+* Silo Worker
+* Forester
+* Crafter
+* Transporter
+* Builder
