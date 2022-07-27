@@ -2,11 +2,6 @@
 
 Within CCWorldPlatform we use the concepts of entetrprise, job, role and task. This wiki intends to explain these concepts and how they are related.
 
-
-
-
-
-
 ## Enterpise (i.e. a Company)
 An enterprise offers services to other entities in the CCWorld.
 
@@ -14,12 +9,7 @@ A service can be
 * providing information (e.g. how much torches are stored in the silo)
 * doing things in the physical minecraft world (e.g. moving objects from one place to another)
 
-An enterprise uses Jobs to implement it's services. 
-
-Typically a service request results in new things 
-
-
-An enterprise may have a list of tasks that must be performed, for which vacancies are posted 1 by 1.
+Typically a service request results in a list of things to be done. The enterprise posts new Job vacancies for each of these things.
 
 ## Job
 
