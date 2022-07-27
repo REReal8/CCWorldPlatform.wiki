@@ -42,7 +42,7 @@ A Role is a typical position played by a CC Turtle.
 
 Depending on what needs to be done a Job has a different Role.
 
-A more technical wat way to see a Role is that it groups a set of related Tasks.
+A more technical way to see a Role is that it groups a set of related Tasks.
 
 Often a role belongs to a specific enterprise (like a forester belonging to a forest), but that is not necessary.
 
