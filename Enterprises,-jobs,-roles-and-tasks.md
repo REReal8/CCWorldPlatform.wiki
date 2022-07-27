@@ -22,6 +22,13 @@ Examples of Enterprises:
 ## Task
 A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
 
+Examples of Tasks
+* Chop Tree
+* Chop Forest
+* Craft Object
+* Build Blueprint
+* Transport Goods
+
 A Task needs to be executed by a CC Turtle. A Task can also refer to an internal process in the turtle (e.g. "is the turtle at the end?").
 
 ## Job
