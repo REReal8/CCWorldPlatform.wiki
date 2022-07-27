@@ -1,6 +1,6 @@
 # What are enterprises, jobs, roles and tasks?
 
-Within CCWorldPlatform we use the concepts of entetrprise, job, role and task. This wiki intends to explain these concepts and how they are related.
+Within CCWorldPlatform we use the concepts of , Job, Role and Task. This wiki intends to explain these concepts and how they are related.
 
 ## Enterpise (i.e. a Company)
 An enterprise offers services to other entities in the CCWorld.
