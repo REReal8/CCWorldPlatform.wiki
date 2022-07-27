@@ -2,7 +2,7 @@
 
 Within CCWorldPlatform we use the concepts of , Job, Role and Task. This wiki intends to explain these concepts and how they are related.
 
-## Enterpise (i.e. a Company)
+## Enterpise
 An enterprise offers services to other entities in the CCWorld.
 
 A service can be
@@ -23,8 +23,7 @@ Examples of Enterprises:
 A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
 
 Examples of Tasks
-* Chop Tree
-* Chop Forest
+* Chop Forest Trees
 * Craft Object
 * Build Blueprint
 * Transport Goods
