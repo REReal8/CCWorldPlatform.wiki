@@ -19,6 +19,8 @@ Examples of Enterprises:
 * Transport Enterprise
 * Energy Enterprise
 
+Note there is only one instance of each of these enterprises. Every enterprise can have 0, 1 of more sites.
+
 ## Site
 A Site is a location on the minecraft map.
 
