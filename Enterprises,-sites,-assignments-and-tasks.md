@@ -44,8 +44,8 @@ A Task is a sequence of things that needs to be done (i.e. moving, rotating, pla
 
 Examples of Tasks
 * Chop the Trees of a Forest
-* Craft an Object
-* Smelt an Object
+* Crafting an Object
+* Fill the furnace with an Object
 * Build a Pattern (Blueprint)
 * Transport items from A to B.
 
