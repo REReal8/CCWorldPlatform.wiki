@@ -1,6 +1,6 @@
 # What are enterprises, sites, assignments, tasks and roles?
 
-Within CCWorldPlatform we use the concepts of , Job, Role and Task. This wiki intends to explain these concepts and how they are related.
+Within CCWorldPlatform we use the concepts of Enterprise, Assignment, Site, Task and Role. This wiki intends to explain these concepts and how they are related.
 
 ## Enterpise
 An enterprise offers services to other entities in the CCWorld.
