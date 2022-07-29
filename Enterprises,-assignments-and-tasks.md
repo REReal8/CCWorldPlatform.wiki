@@ -9,7 +9,7 @@ A service can be
 * providing information (e.g. how much torches are stored in the silo)
 * doing things in the physical minecraft world (e.g. moving objects from one place to another)
 
-The enterprise contains the logic for managing these services. A service (api function) is implemented by means of returning an object and/ or by posting asynchronous Assignment(s).
+The enterprise contains the logic for managing these services. A service is implemented by means of a api-function that returns an object and/ or by posting asynchronous Assignment(s). 
 
 Examples of Enterprises:
 * Silo
