@@ -9,7 +9,9 @@ A service can be
 * providing information (e.g. how much torches are stored in the silo)
 * doing things in the physical minecraft world (e.g. moving objects from one place to another)
 
-The enteprise implements these services by means of Jobs. 
+The enterprise implements these services by means of Jobs. 
+
+The enterprises contain the logic.
 
 Examples of Enterprises:
 * Silo
