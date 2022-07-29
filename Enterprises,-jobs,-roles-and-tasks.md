@@ -30,7 +30,9 @@ Examples of Tasks
 * Build Blueprint
 * Transport Goods
 
-A Task needs to be executed by a CC Turtle. A Task can also refer to an internal process in the turtle (e.g. "is the turtle at the end?").
+A Task needs to be executed by a CC Turtle. A turtle can only execute one Task at a time.
+
+A Task can also refer to an internal process in the turtle (e.g. "is the turtle at the end?").
 
 ## Job
 A Job is a (temporary) position within an enterprise. 
