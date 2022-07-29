@@ -61,6 +61,6 @@ Often a Role has a close connection to a specific Enterprise (like a forester be
 Examples of Roles
 * Silo Worker
 * Forester
-* Crafter
+* Alchemist
 * Transporter
 * Builder
