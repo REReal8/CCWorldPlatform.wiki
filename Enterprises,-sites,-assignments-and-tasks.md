@@ -30,11 +30,16 @@ Examples of Sites
 * Alchemist Station (used by an Alchemist Enterprise)
 
 ## Assignment
-A Job is a (temporary) position within an enterprise. 
+An Assignment is something that needs to be done within the global (distributed) minecraft world.
 
-Typically a service request within an enteprise results in a list of things to be done (Tasks). The enterprise posts Job vacancies to have each of these Tasks executed. 
+An Assignment is a combination of these things:
+* Task (Function + Arguments) to be executed.
+* Callback function to be executed after completion of the Task.
+* Meta information on the Assignment that can be used in assigning an Assignment to a Turtle.
 
-A Job can also be done without a Task, in that case it is only processing information (e.g. processing messages).
+Typically a service request within an Enterprise results different things to be done. The Enterprise posts an Assignment for each of these Tasks.
+
+An Assignment could also be done without a Task, in that case it is only processing information.
 
 ## Task
 A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
