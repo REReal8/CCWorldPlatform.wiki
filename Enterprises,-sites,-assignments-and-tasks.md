@@ -33,9 +33,9 @@ Examples of Sites
 An Assignment is something that needs to be done within the global (distributed) minecraft world.
 
 An Assignment is a combination of these things:
+* Meta information about the Assignment (e.g. time to be executed, location, energy usage) that can be used in assigning an Assignment to a Turtle.
 * Task (Function + Arguments) to be executed.
 * Callback function to be executed after completion of the Task.
-* Meta information on the Assignment that can be used in assigning an Assignment to a Turtle.
 
 Typically a service request within an Enterprise results different things to be done. The Enterprise posts an Assignment for each of these Tasks.
 
