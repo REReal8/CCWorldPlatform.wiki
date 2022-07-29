@@ -42,13 +42,13 @@ Typically a service request within an Enterprise results different things to be 
 An Assignment could also be done without a Task, in that case it is only processing information.
 
 ## Task
-A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
+A Task is a sequence of things that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
 
 Examples of Tasks
-* Chop Forest Trees
-* Craft Object
-* Build Blueprint
-* Transport Goods
+* Chop the Trees of a Forest
+* Craft an Object
+* Build a Pattern (Blueprint)
+* Transport Goods from A to B.
 
 A Task needs to be executed by a CC Turtle. A turtle can only execute one Task at a time.
 
