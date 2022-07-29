@@ -1,4 +1,4 @@
-# What are enterprises, assignments, tasks and roles?
+# What are enterprises, sites, assignments, tasks and roles?
 
 Within CCWorldPlatform we use the concepts of , Job, Role and Task. This wiki intends to explain these concepts and how they are related.
 
