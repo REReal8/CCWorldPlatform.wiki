@@ -22,7 +22,7 @@ Examples of Enterprises:
 ## Site
 A Site is a location on the minecraft map.
 
-Typically a Site is used by an enterprise.
+Typically a Site is used by an Enterprise.
 
 Examples of Sites
 * Silo (used by a Storage Enterprise)
