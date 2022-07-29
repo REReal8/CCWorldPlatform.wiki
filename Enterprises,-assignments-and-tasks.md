@@ -1,4 +1,4 @@
-# What are enterprises, jobs, roles and tasks?
+# What are enterprises, assignments, tasks and roles?
 
 Within CCWorldPlatform we use the concepts of , Job, Role and Task. This wiki intends to explain these concepts and how they are related.
 
@@ -12,12 +12,12 @@ A service can be
 The enterprise contains the logic for managing these services. A service is implemented by means of a api-function that returns an object and/ or by posting asynchronous Assignment(s). 
 
 Examples of Enterprises:
-* Silo
-* Forest
-* Crafting Station
-* Construction Company
-* Transport Company
-* Energy Company
+* Storage Enterprise (aka Silo)
+* Lumber Enterprise (aka Forest)
+* Alchemist Station
+* Construction Enterprise
+* Transport Enterprise
+* Energy Enterprise
 
 ## Assignment
 A Job is a (temporary) position within an enterprise. 
