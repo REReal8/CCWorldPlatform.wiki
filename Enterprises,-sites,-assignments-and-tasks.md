@@ -37,7 +37,7 @@ An Assignment is a combination of these things:
 * Task (Function + Arguments) to be executed.
 * Callback function to be executed after completion of the Task.
 
-Typically a service request within an Enterprise results different things to be done. The Enterprise posts an Assignment for each of these Tasks.
+Typically a service request within an Enterprise results in different things to be done in the minecraft world. The Enterprise posts an Assignment for each of these things to be done.
 
 An Assignment could also be done without a Task, in that case it is only processing information.
 
