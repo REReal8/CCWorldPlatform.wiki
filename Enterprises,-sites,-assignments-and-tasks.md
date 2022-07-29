@@ -45,8 +45,9 @@ A Task is a sequence of things that needs to be done (i.e. moving, rotating, pla
 Examples of Tasks
 * Chop the Trees of a Forest
 * Craft an Object
+* Smelt an Object
 * Build a Pattern (Blueprint)
-* Transport Goods from A to B.
+* Transport items from A to B.
 
 A Task needs to be executed by a CC Turtle. A turtle can only execute one Task at a time.
 
