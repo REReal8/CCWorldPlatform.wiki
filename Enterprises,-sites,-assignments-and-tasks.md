@@ -49,9 +49,9 @@ Examples of Tasks
 * Build a Pattern (Blueprint)
 * Transport items from A to B.
 
-A Task needs to be executed by a CC Turtle. A turtle can only execute one Task at a time.
+A Task needs to be executed by a Turtle. A Turtle can only execute one Task at a time.
 
-A Task can also refer to an internal process in the turtle (e.g. "is the turtle at the end?").
+A Task can also refer to an internal process in the Turtle (e.g. "is the turtle at the end?").
 
 ## Role
 A Role is a typical position played by a CC Turtle.
