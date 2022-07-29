@@ -12,12 +12,22 @@ A service can be
 The enterprise contains the logic for managing these services. A service is implemented by means of a api-function that returns an object and/ or by posting asynchronous Assignment(s). 
 
 Examples of Enterprises:
-* Storage Enterprise (likely by using a Silo)
-* Wood Enterprise (likely by using a Forest)
-* Alchemist Station
+* Storage Enterprise
+* Wood Enterprise
+* Alchemist Enterprise
 * Construction Enterprise
 * Transport Enterprise
 * Energy Enterprise
+
+## Site
+A Site is a location on the minecraft map.
+
+Typically a Site is used by an enterprise.
+
+Examples of Sites
+* Silo (used by a Storage Enterprise)
+* Forest (used by a Forest Enterprise)
+* Alchemist Station (used by an Alchemist Enterprise)
 
 ## Assignment
 A Job is a (temporary) position within an enterprise. 
