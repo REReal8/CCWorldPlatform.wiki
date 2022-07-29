@@ -39,8 +39,6 @@ An Assignment is a combination of these things:
 
 Typically a service request within an Enterprise results in different things to be done in the minecraft world. The Enterprise posts an Assignment for each of these things to be done.
 
-An Assignment could also be done without a Task, in that case it is only processing information.
-
 ## Task
 A Task is a sequence of things that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
 
