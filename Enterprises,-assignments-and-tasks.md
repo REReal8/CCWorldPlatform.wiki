@@ -9,9 +9,7 @@ A service can be
 * providing information (e.g. how much torches are stored in the silo)
 * doing things in the physical minecraft world (e.g. moving objects from one place to another)
 
-The enterprise implements these services by means of Jobs. 
-
-The enterprises contain the logic.
+The enterprise contains the logic for managing these services. A service (api function) is implemented by means of returning an object and/ or by posting asynchronous Assignment(s).
 
 Examples of Enterprises:
 * Silo
@@ -20,6 +18,13 @@ Examples of Enterprises:
 * Construction Company
 * Transport Company
 * Energy Company
+
+## Assignment
+A Job is a (temporary) position within an enterprise. 
+
+Typically a service request within an enteprise results in a list of things to be done (Tasks). The enterprise posts Job vacancies to have each of these Tasks executed. 
+
+A Job can also be done without a Task, in that case it is only processing information (e.g. processing messages).
 
 ## Task
 A Task is something that needs to be done in the physical minecraft world. A Task typically takes some time to execute.
@@ -33,13 +38,6 @@ Examples of Tasks
 A Task needs to be executed by a CC Turtle. A turtle can only execute one Task at a time.
 
 A Task can also refer to an internal process in the turtle (e.g. "is the turtle at the end?").
-
-## Job
-A Job is a (temporary) position within an enterprise. 
-
-Typically a service request within an enteprise results in a list of things to be done (Tasks). The enterprise posts Job vacancies to have each of these Tasks executed. 
-
-A Job can also be done without a Task, in that case it is only processing information (e.g. processing messages).
 
 ## Role
 A Role is a typical position played by a CC Turtle.
