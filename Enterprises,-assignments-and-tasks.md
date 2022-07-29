@@ -12,8 +12,8 @@ A service can be
 The enterprise contains the logic for managing these services. A service is implemented by means of a api-function that returns an object and/ or by posting asynchronous Assignment(s). 
 
 Examples of Enterprises:
-* Storage Enterprise (aka Silo)
-* Lumber Enterprise (aka Forest)
+* Storage Enterprise (likely by using a Silo)
+* Wood Enterprise (likely by using a Forest)
 * Alchemist Station
 * Construction Enterprise
 * Transport Enterprise
