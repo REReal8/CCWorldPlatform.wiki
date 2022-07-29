@@ -33,7 +33,7 @@ Examples of Sites
 An Assignment is something that needs to be done within the global (distributed) minecraft world.
 
 An Assignment is a combination of these things:
-* Meta information about the Assignment (e.g. time to be executed, location, energy usage) that can be used in assigning an Assignment to a Turtle.
+* Meta information about the Assignment (e.g. time to be executed, location, energy usage, tool needed) that can be used in assigning an Assignment to a Turtle.
 * Task (Function + Arguments) to be executed.
 * Callback function to be executed after completion of the Task.
 
@@ -51,18 +51,10 @@ Examples of Tasks
 
 A Task needs to be executed by a Turtle. A Turtle can only execute one Task at a time.
 
-A Task can also refer to an internal process in the Turtle (e.g. "is the turtle at the end?").
-
 ## Role
-A Role is a typical position played by a CC Turtle.
+A Role is a source code File that groups a set of related Tasks in lua functions. Each of these functions needs to get it's data as an argument to the function, i.e. a Role does not have internal data.
 
-Depending on what needs to be done a Job has a different Role.
-
-A more technical way to see a Role is that it is a file that groups a set of related Tasks in lua functions. Each of these functions needs to get it's data as an argument to the function, i.e. a Role does not have internal data.
-
-Often a role belongs to a specific enterprise (like a forester belonging to a forest), but that is not necessary.
-
-Depending on the role, a Turtle may require a certain tool.
+Often a Role has a close connection to a specific Enterprise (like a forester belonging to a Wood Enterprise), but that is not necessary.
 
 Examples of Roles
 * Silo Worker
