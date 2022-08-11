@@ -1,4 +1,8 @@
+# Project
+A project is a pre-definded sequence of services (of an enterprise). 
+
 # Project definition
+
 ## Examples
 
     local projectBlueprints = {
