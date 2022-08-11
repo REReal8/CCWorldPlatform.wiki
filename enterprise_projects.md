@@ -1,8 +1,7 @@
 # Project
-A project is a pre-definded sequence of services (of an enterprise). 
+A project is a pre-definded sequence of services (of an enterprise) that is executed by the enterprise_projects. 
 
 # Project definition
-
 ## Examples
 
     local projectBlueprints = {
@@ -46,7 +45,8 @@ A project is a pre-definded sequence of services (of an enterprise).
         },
     }
 
-## project running data
+# project running data
+## examples
     dht.projects.[projectid] = {
         currentStep = 2,
         outputs = {
