@@ -22,7 +22,7 @@ A project is a pre-definded sequence of services (of an enterprise).
                 },                                                                                              output = nil },
         },
             returnData = {
-                { keyName = "storageLocation", valueSource = 1, sourceKey = "siteData.location" },
+                { keyName = "storageData", valueSource = 1, sourceKey = "siteData" },
             }
         },
         BuildByBlueprint = {
