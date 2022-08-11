@@ -1,11 +1,12 @@
 # Discussed 11-8-2022
 
 Things to do:
-* extend coreassignment to handle metadata condition of a boolean function that take a table as input
-* rewrite enterprise_wood
-* rewrite enterprise_alchemist
+* extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
+* split enterprise_colonization in smaller parts (R)
+* rewrite enterprise_wood (G)
+* rewrite enterprise_alchemist (G)
 * implement enterprise_projects
-* rewrite enterprise_colonization (settle part)
+* rewrite enterprise_colonization (settle part) using projects (R)
 * implement enterprise_shop
 
 Remarks
