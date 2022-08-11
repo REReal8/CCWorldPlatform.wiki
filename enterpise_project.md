@@ -8,15 +8,15 @@ A project is a pre-definded sequence of services (of an enterprise).
     local projectBlueprints = {
         CreateNewWorld = {
             services = {
-                { serviceName = "enterprise_colonization.PlanNewWorld", input = nil,                            output = "table met startLocation en siteData" },
-                { serviceName = "enterprise_colonization.Settle",       input = {
+                { serviceName = "enterprise_colonization.PlanNewWorld", async = false, input = nil,                            output = "table met startLocation en siteData" },
+                { serviceName = "enterprise_colonization.Settle",      async = true,  input = {
                     { keyName = "location",             valueSource = 1, sourceKey = "startLocation" },
                 },                                                                                              output = "table met 1 key: basicSettlingDone" },
-                { serviceName = "enterprise_storage.BuildSite",         input = {
+                { serviceName = "enterprise_storage.BuildSite",         async = true, input = {
                     { keyName = "siteData",             valueSource = 1, sourceKey = "siteData" },
                     { keyName = "settleSuccesfull",     valueSource = 2, sourceKey = "basicSettleingDone" },  -- forces to wait for step 2 before starting this one
                 },                                                                                              output = "table met 1 key: storageBuildDone" },
-                { serviceName = "enterprise_storage.NewSite",           input = {
+                { serviceName = "enterprise_storage.NewSite",           async = true, input = {
                     { keyName = "siteData",             valueSource = 1, sourceKey = "siteData" },
                     { keyName = "BuidlSuccesfull",      valueSource = 3, sourceKey = "storageBuildDone" },  -- forces to wait for step 2 before starting this one
                 },                                                                                              output = nil },
