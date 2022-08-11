@@ -17,14 +17,18 @@ A sync service that is used in the projectDefinition should have this format
     function ServiceFunction(serviceData)
        -- implementation
 
-       return results -- (table)
+       return serviceResults -- (table)
     end
 
 An async service that is used in the projectDefinition should have this format
 
     function ServiceFunction(serviceData, callbackFunction, callbackData)
-       -- implementation
+       -- implementation       
     end
+
+where at some point the service should cause the call of
+
+    callbackFunction(callbackData, serviceResults)
 
 # Project definition
 ## Examples
