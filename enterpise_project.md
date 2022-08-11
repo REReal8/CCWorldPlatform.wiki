@@ -1,2 +1,55 @@
-# Project defintion
+# Project definition
 ## Examples
+
+    local projectBlueprints = {
+        CreateNewWorld = {
+            services = {
+                { serviceName = "enterprise_colonization.PlanNewWorld", input = nil,                            output = "table met startLocation en siteData" },
+                { serviceName = "enterprise_colonization.Settle",       input = {
+                    { keyName = "location",             valueSource = 1, sourceKey = "startLocation" },
+                },                                                                                              output = "table met 1 key: basicSettlingDone" },
+                { serviceName = "enterprise_storage.BuildSite",         input = {
+                    { keyName = "siteData",             valueSource = 1, sourceKey = "siteData" },
+                    { keyName = "settleSuccesfull",     valueSource = 2, sourceKey = "basicSettleingDone" },  -- forces to wait for step 2 before starting this one
+                },                                                                                              output = "table met 1 key: storageBuildDone" },
+                { serviceName = "enterprise_storage.NewSite",           input = {
+                    { keyName = "siteData",             valueSource = 1, sourceKey = "siteData" },
+                    { keyName = "BuidlSuccesfull",      valueSource = 3, sourceKey = "storageBuildDone" },  -- forces to wait for step 2 before starting this one
+                },                                                                                              output = nil },
+        },
+            returnData = {
+                { keyName = "storageLocation", valueSource = 1, sourceKey = "siteData.location" },
+            }
+        },
+        BuildByBlueprint = {
+            services = {
+                { serviceName = "enterprise_construction.CalculateItemsNeeded", input = "projectData.blueprint", output = "table met 1 key: itemList"},
+                { serviceName = "enterprise_store.OrderItems",                  input = "output 1 -> itemList", output = "table met 1 key: pickupLocation"},
+                { serviceName = "enterprise_construction.BuildBlueprint",       input = {
+                    storagedata =  "projectData.storageData",
+                    blueprint =    "projectData.blueprint",
+                    itemLocation = "output 2 -> pickupLocation"
+                }, output = "nil"}
+            },
+            returnData = {""},
+        },
+        ExpandStorage = { -- not the best example. but intend is to be recursive (project using another project)
+            services = {
+                { serviceName = "enterprise_storage.GetStorageBlueprint",       input = "projecData.storageData", output = "table met 1 key: blueprint"},
+                { serviceName = "enterprise_project.BuildByBlueprint",          input = "output 1 -> blueprint", output = "nil"},
+            },
+            returnData = {""},
+        },
+    }
+
+## project running data
+    dht.projects.[projectid] = {
+        currentStep = 2,
+        outputs = {
+            { startLocation = {}, siteData = {}}
+        },
+        blueprintName = "CreateNewWorld",
+        projectId = "",
+        callbackFunction = "", -- aan het einde, terug naar de aanvrager van dit project
+        callbackData = {},
+    }
