@@ -5,7 +5,7 @@ A project is a pre-definded sequence of services (of an enterprise) that is exec
 ## Starting a project
 
     local projectDefinition = { }                -- (table) project definition (see below)
-    local projectInputData= { }                  -- (table) project data
+    local projectInputData = { }                 -- (table) project data
     local callbackFunction = "aFile.A_Callback"  -- (string) a callback function
     local callbackData = { }                     -- (table) callback function data
 
