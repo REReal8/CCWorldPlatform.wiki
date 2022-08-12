@@ -12,30 +12,41 @@ A project is a pre-definded sequence of services (of an enterprise) that is exec
     enterprise_projects.StartProject(projectDefinition, projectInputData, callbackFunction, callbackData)
 
 ## Service function format
-A sync service that is used in the projectDefinition should have this format
+A sync service that is used in the projectDefinition should have this format:
 
     function ServiceFunction(serviceData)
+       -- This public sync service <description of what it does>
+       --
+       -- Parameters
+       --    serviceData - (table) data the service needs to execute
+       --
+       -- Return value:
+       --    (table) with results of the service
+
        -- implementation
 
        return serviceResults -- (table)
     end
 
-An async service that is used in the projectDefinition should have this format
+An async service that is used in the projectDefinition should have this format:
 
     function ServiceFunction(serviceData, callbackFunction, callbackData)
-       -- This public service <description of what it does>
+       -- This public async service <description of what it does>
        --
        -- Parameters
        --    serviceData      - (table) data the service needs to execute
        --    callbackFunction - (string) function name to call once the service is done
        --    callbackData     - (table) data to supply to callback
+       --
+       -- Return value:
+       --    nil
 
        -- implementation       
     end
 
 where at some point the service should cause the call of
 
-    callbackFunction(callbackData, serviceResults) -- (table) serviceResults
+    callbackFunction(callbackData, serviceResults) -- (table) with results of the service
 
 # Project definition
 ## Examples
