@@ -14,7 +14,7 @@ The enterprise contains the logic for managing these services. A service is impl
 Examples of Enterprises:
 * Storage Enterprise
 * Wood Enterprise
-* Alchemist Enterprise
+* Factory Enterprise
 * Construction Enterprise
 * Transport Enterprise
 * Energy Enterprise
