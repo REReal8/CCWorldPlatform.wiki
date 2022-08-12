@@ -69,8 +69,8 @@ It is recommended that function name should reflect that it is a question, e.g.
 
     function IsThisAndThatSo(queryData)
 
-# Project definition
-## Examples
+# Examples
+## Project definition
 
     local projectBlueprints = {
         CreateNewWorld = {
@@ -113,8 +113,7 @@ It is recommended that function name should reflect that it is a question, e.g.
         },
     }
 
-# project running data
-## examples
+## project running data
     dht.projects.[projectid] = {
         currentStep = 2,
         outputs = {
