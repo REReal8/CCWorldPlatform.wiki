@@ -39,7 +39,7 @@ An async service that is used in the projectDefinition should have this format:
        --    callbackData     - (table) data to supply to callback
        --
        -- Return value:
-       --    nil
+       --    nil              - (nil) ignored
 
        -- implementation       
     end
