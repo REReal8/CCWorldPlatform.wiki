@@ -2,12 +2,12 @@
 
 ## Done:
 * implement enterprise_projects (G+R)
+* rewrite enterprise_colonization (settle part) using projects (R)
 
 ## Things to do:
 * extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
 * rewrite enterprise_wood (G)
 * rewrite enterprise_alchemist (G)
-* rewrite enterprise_colonization (settle part) using projects (R)
 * implement enterprise_shop
 
 
