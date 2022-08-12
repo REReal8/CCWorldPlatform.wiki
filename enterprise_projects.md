@@ -23,12 +23,19 @@ A sync service that is used in the projectDefinition should have this format
 An async service that is used in the projectDefinition should have this format
 
     function ServiceFunction(serviceData, callbackFunction, callbackData)
+       -- This public service <description of what it does>
+       --
+       -- Parameters
+       --    serviceData      - (table) data the service needs to execute
+       --    callbackFunction - (string) function name to call once the service is done
+       --    callbackData     - (table) data to supply to callback
+
        -- implementation       
     end
 
 where at some point the service should cause the call of
 
-    callbackFunction(callbackData, serviceResults)
+    callbackFunction(callbackData, serviceResults) -- (table) serviceResults
 
 # Project definition
 ## Examples
