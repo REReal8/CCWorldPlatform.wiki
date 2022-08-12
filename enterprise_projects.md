@@ -48,6 +48,27 @@ where at some point the service should cause the call of
 
     callbackFunction(callbackData, serviceResults) -- (table) with results of the service
 
+## Query function format
+Queries can (will) be used in assignments _(hence consider moving this description elsewhere)_ to check a condition. They are a sync function that should take 1 table parameter and return true or false.
+
+    function QueryFunction(queryData)
+       -- This public sync function answers the question if <description of what it does>
+       --
+       -- Parameters
+       --    queryData- (table) data the query needs to answer the question
+       --
+       -- Return value:
+       --    (boolean) wether the answer to the question is true or false
+
+       -- implementation
+
+       return serviceResults -- (table)
+    end
+
+It is recommended that function name should reflect that it is a question, e.g.
+
+    function IsThisAndThatSo(queryData)
+
 # Project definition
 ## Examples
 
