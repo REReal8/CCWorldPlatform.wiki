@@ -29,7 +29,7 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
 * `ccwprp://turtle:29/slot=6/` to locate inventory slot 6 within the turtle with `computer id=29`.
 * `ccwprp://turtle?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
 * `ccwprp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
-* `ccwprp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
+* `ccwprp://storage/site=1/chest=7` to locate chest `7` within site `1` in the Storage.
 * `ccwprp://shop` to locate the Shop.
 
 Note that the above examples are in the URI string notation format. We might however chose to implement a URL in terms of a lua table consisting of an array of the various URI (sub)components as `{key = value}` pair. For example we could have `url = {scheme="ccwprp", authority="world", path={x=12, y=12, z= 1}, query={"minecraft:torch"=5, "minecraft:birch_log"=3}}` where likely the scheme is omitted as it is implicit within CCWP.
