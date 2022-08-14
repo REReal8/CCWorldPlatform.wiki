@@ -3,7 +3,7 @@ Within a CCW we often need to be able to locate minecraft items (like e.g. `mine
 
 Items can be in all kinds of "locations" like in the inventory of a turtle, in a chest, in a storage system, etc. 
 
-We might also have the wish to reference items in a more "virtual" item "location". An example of this might be a Shop from which an item can be retrieved. Conceptually one could think of a Forest (or any other production facility) as a virtual location from which an item can be retrieved.
+We might also have the wish to reference items in a more "virtual" item "location". An example of this might be a Shop from which an item can be retrieved. Conceptually one could even think of a Forest (or any other production facility) as a virtual location from which an item can be retrieved.
 
 # Uniform Resource Locator (URL)
 It would be usefull to be able to reference all those different resources in a uniform way. This would, amongst other things, allow for the referencing of item handling within enterprise services, including their interaction, in the same uniform way.
