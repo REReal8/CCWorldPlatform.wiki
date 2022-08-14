@@ -10,7 +10,8 @@ It would be usefull to be able to reference all those different item "locations"
 
 Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Item Locators (UIL's for short). 
 
-# UIL syntax
+## UIL syntax
 We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify UIL's.
 
+The UIL
 
