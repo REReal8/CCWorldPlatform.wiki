@@ -31,4 +31,4 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
 * `ccwrp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
 * `ccwrp://shop` to locate the Shop.
 
-Note that the above examples are in the URI string notation format. We might however chose to implement a URL in terms of a lua table consisting of the various URI (sub)components as `{key = value}` pair.
+Note that the above examples are in the URI string notation format. We might however chose to implement a URL in terms of a lua table consisting of an array of the various URI (sub)components as `{key = value}` pair, i.e. e.g. `url = {scheme="ccwrp", host="world", path={x=12, y=12, z= 1}, query={"minecraft:torch"=5, "minecraft:birch_log"=3}}`.
