@@ -15,8 +15,9 @@ We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resourc
 
 The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
 * A **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
-* A **authority** component consisting of
-    * a **host** component identifying the 
+* An **authority** component consisting of
+    * a **host** subcomponent consisting of the name of xxx (e.g. `inventory`, `chest`, `storage`, `store`)
+    * an optional **port** subcomponent (e.g. to identify which turtle, or a specific place within a storage)
 * A **path** component xxx
 * An optional **query** component consisting of a list of key, value pairs with
     * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
