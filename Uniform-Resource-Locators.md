@@ -24,7 +24,7 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
     * **value** defined as the amount of items (like e.g. `4`) that are referenced
 
 ## CCW URL examples
-* `ccwrp://inventory` to locate the inventory of the current turtle, i.e. the turtle that acts upon the URL.
+* `ccwrp://inventory` to locate the inventory of the current turtle (i.e. the turtle that is to execute code that is based on the URL).
 * `ccwrp://inventory:29` to locate the inventory of turtle 29.
 * `ccwrp://inventory?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
 * `ccwrp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
