@@ -17,8 +17,8 @@ The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/
 * A **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
 * An **authority** component consisting of
     * a **host** subcomponent consisting of the name of xxx (e.g. `inventory`, `chest`, `storage`, `store`)
-    * an optional **port** subcomponent (e.g. to identify which turtle, or a specific place within a storage)
-* A **path** component xxx
+    * an optional **port** subcomponent (e.g. to identify which turtle (by `computer id`))
+* An optional **path** component identifyng a path within the **host** (e.g. a specific place within a storage, i.e. a `site` and a specific `chest`)
 * An optional **query** component consisting of a list of key, value pairs with
     * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
     * **value** defined as the amount of items (like e.g. `4`) that are referenced
