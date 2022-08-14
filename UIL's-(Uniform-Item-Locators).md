@@ -13,5 +13,8 @@ Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for
 ## UIL syntax
 We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify UIL's.
 
-The UIL
+The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
+* We name the URI **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
+* We URI **authority** component is defined by
+    * a **host** component 
 
