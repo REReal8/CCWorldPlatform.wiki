@@ -26,7 +26,7 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
 ## CCWP URL examples
 * `ccwprp://turtle` to locate the current turtle (i.e. the turtle that is to execute code that is based on the URL).
 * `ccwprp://turtle:29` to locate turtle with `computer id=29`.
-* `ccwprp://turtle:29/slot=6/` to locate inventory slot 6 within the turtle with `computer id=29`.
+* `ccwprp://turtle:29/slot=6/` to locate inventory `slot 6` within the turtle with `computer id=29`.
 * `ccwprp://turtle?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
 * `ccwprp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
 * `ccwprp://storage/site=1/chest=7` to locate chest `7` within site `1` of the Storage.
