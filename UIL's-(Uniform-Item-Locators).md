@@ -14,7 +14,12 @@ Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for
 We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify UIL's.
 
 The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
-* We name the URI **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
-* We URI **authority** component is defined by
-    * a **host** component 
+* A **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
+* A **authority** component consisting of
+    * a **host** component identifying the 
+* A **path** component xxx
+* An optional **query** component consisting of a list of key, value pairs with
+    * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
+    * **value** defined as the amount of items (like e.g. `4`) that are referenced
+
 
