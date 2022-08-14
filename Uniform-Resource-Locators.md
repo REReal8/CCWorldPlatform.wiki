@@ -23,7 +23,7 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
     * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
     * **value** defined as the amount of items (like e.g. `4`) that are referenced
 
-### CCW URL examples
+## CCW URL examples
 * `ccwrp://inventory:29` to locate the inventory of turtle 29.
 * `ccwrp://inventory:7?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of turtle 7.
 * `ccwrp://location:12:12:1:0:1` to locate the [location]() `{x=12, y=12, z= 1, dx=0, dy=1}`. _note: ToDo decide if a location is to be part of the **port** subcomponent or part of the **path** component_
