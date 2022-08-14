@@ -1,0 +1,33 @@
+# The need to locate minecraft items and resources
+Within a CCW we often need to be able to locate minecraft items (like e.g. `minecraft:birch_log`). 
+
+Items can be in all kinds of "locations" like in the inventory of a turtle, in a chest, in a storage system, etc. 
+
+We might also have the wish to reference items in a more "virtual" item "location". An example of this might be a Shop from which an item can be retrieved. Conceptually one could think of a Forest (or any other production facility) as a virtual location from which an item can be retrieved.
+
+# Uniform Resource Locator (URL)
+It would be usefull to be able to reference all those different resources in a uniform way. This would, amongst other things, allow for the referencing of item handling within enterprise services, including their interaction, in the same uniform way.
+
+Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Resource Locator'ss (URL's for short). 
+
+## CCW URL syntax
+We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify URL's.
+
+The URL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
+* A **scheme** component `ccwrp` which stands for Computer Craft World Resource Protocol.
+* An **authority** component consisting of
+    * a **host** subcomponent consisting of a registered name (e.g. `inventory`, `location`, `storage`, `shop`)
+    * an optional **port** subcomponent (e.g. to identify which turtle (by `computer id`))
+* An optional **path** component identifyng a path within the **host** (e.g. a specific place within the storage, i.e. a `site` and a `chest`)
+* An optional **query** component consisting of a list of key, value pairs with
+    * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
+    * **value** defined as the amount of items (like e.g. `4`) that are referenced
+
+### CCW URL examples (in URI string notation)
+* `ccwrp://inventory:29` to locate the inventory of turtle 29.
+* `ccwrp://inventory:7?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of turtle 7.
+* `ccwrp://location:12:12:1:0:1` to locate the [location]() `{x=12, y=12, z= 1, dx=0, dy=1}`.
+* `ccwrp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
+* `ccwrp://shop` to reference the shop.
+
+
