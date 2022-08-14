@@ -1,11 +1,11 @@
-# The need to locate minecraft items
+# The need to locate minecraft items and resources
 Within a CCW we often need to be able to locate minecraft items (like e.g. `minecraft:birch_log`). 
 
 Items can be in all kinds of "locations" like in the inventory of a turtle, in a chest, in a storage system, etc. 
 
 We might also have the wish to reference items in a more "virtual" item "location". An example of this might be a Shop from which an item can be retrieved. Conceptually one could think of a Forest (or any other production facility) as a virtual location from which an item can be retrieved.
 
-# Uniform Item Locator (UIL)
+# Uniform Resoruce Locator (URL)
 It would be usefull to be able to reference all those different item "locations" in a uniform way. This would allow for the referencing of item handling within enterprise services, including their interaction, in the same uniform way.
 
 Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Item Locators (UIL's for short). 
