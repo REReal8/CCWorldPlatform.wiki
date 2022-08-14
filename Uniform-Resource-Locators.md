@@ -16,7 +16,7 @@ We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resourc
 The URL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
 * A **scheme** component `ccwrp` which stands for Computer Craft World Resource Protocol.
 * An **authority** component consisting of
-    * a **host** subcomponent consisting of a registered name (e.g. `inventory` (of a turtle), `world` (of minecraft), `storage`, `shop`)
+    * a **host** subcomponent consisting of a registered name (e.g. `turtle` (typically the inventory), `world` (of minecraft), `storage`, `shop`)
     * an optional **port** subcomponent (e.g. to identify which turtle (by `computer id`))
 * An optional **path** component identifyng a path within the **host** (e.g. a specific place within the storage, i.e. a `site` and a `chest`)
 * An optional **query** component consisting of a list of key, value pairs with
@@ -24,9 +24,9 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
     * **value** defined as the amount of items (like e.g. `4`) that are referenced
 
 ## CCW URL examples
-* `ccwrp://inventory` to locate the inventory of the current turtle (i.e. the turtle that is to execute code that is based on the URL).
-* `ccwrp://inventory:29` to locate the inventory of turtle 29.
-* `ccwrp://inventory?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
+* `ccwrp://turtle` to locate the current turtle (i.e. the turtle that is to execute code that is based on the URL).
+* `ccwrp://turtle:29` to locate turtle with `computer id=29`.
+* `ccwrp://turtle?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
 * `ccwrp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
 * `ccwrp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
 * `ccwrp://shop` to locate the Shop.
