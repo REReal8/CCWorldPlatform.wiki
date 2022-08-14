@@ -16,7 +16,7 @@ We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resourc
 The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
 * A **scheme** component `ccwip` which stands for Computer Craft World Item Protocol.
 * An **authority** component consisting of
-    * a **host** subcomponent consisting of a registered name (e.g. `inventory`, `storage`, `shop`)
+    * a **host** subcomponent consisting of a registered name (e.g. `inventory`, `location`, `storage`, `shop`)
     * an optional **port** subcomponent (e.g. to identify which turtle (by `computer id`))
 * An optional **path** component identifyng a path within the **host** (e.g. a specific place within the storage, i.e. a `site` and a `chest`)
 * An optional **query** component consisting of a list of key, value pairs with
@@ -26,5 +26,7 @@ The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/
 ### UIL examples (in URI string notation)
 * `ccwip://inventory:29` to locate the inventory of turtle 29.
 * `ccwip://inventory:7?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of turtle 7.
-* `ccwip://storage/silo1/7` to locate chest `7` within site `silo1` bla in the Storage.
+* `ccwip://location:12:12:1:0:1` to locate the [location]() `{x=12, y=12, z= 1, dx=0, dy=1}`.
+* `ccwip://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
+
 
