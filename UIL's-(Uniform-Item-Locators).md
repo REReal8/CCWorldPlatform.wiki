@@ -28,5 +28,6 @@ The UIL syntax is defined by using the following [URI](https://en.wikipedia.org/
 * `ccwip://inventory:7?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of turtle 7.
 * `ccwip://location:12:12:1:0:1` to locate the [location]() `{x=12, y=12, z= 1, dx=0, dy=1}`.
 * `ccwip://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
+* `ccwip://shop` to reference the shop.
 
 
