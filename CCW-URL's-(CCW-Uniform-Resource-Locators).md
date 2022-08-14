@@ -8,7 +8,7 @@ We might also have the wish to reference items in a more "virtual" item "locatio
 # Uniform Resource Locator (URL)
 It would be usefull to be able to reference all those different resources in a uniform way. This would, amongst other things, allow for the referencing of item handling within enterprise services, including their interaction, in the same uniform way.
 
-Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Resource Locator'ss (URL's for short). 
+Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Resource Locator's (URL's for short). 
 
 ## CCW URL syntax
 We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify URL's.
