@@ -1,1 +1,1 @@
-Welcome to the CCWorldPlatform wiki!
+Welcome to the Computer Craft World (CCW) wiki!
