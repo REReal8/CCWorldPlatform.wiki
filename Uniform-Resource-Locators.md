@@ -1,5 +1,5 @@
 # The need to locate minecraft items and resources
-Within a CCW we often need to be able to locate minecraft items (like e.g. `minecraft:birch_log`). 
+Within a CCWP we often need to be able to locate minecraft items (like e.g. `minecraft:birch_log`). 
 
 Items can be in all kinds of "locations" like in the inventory of a turtle, in a chest, in a storage system, etc. 
 
@@ -10,11 +10,11 @@ It would be usefull to be able to reference all those different resources in a u
 
 Inspired by the widely used [URL](https://en.wikipedia.org/wiki/URL) concept for referencing web resources. We introduce the CCW concept of Uniform Resource Locator's (URL's for short). 
 
-## CCW URL syntax
+## CCWP URL syntax
 We chose to adopt the [URI syntax](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier#Syntax) to specify URL's.
 
 The URL syntax is defined by using the following [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) components
-* A **scheme** component `ccwrp` which stands for Computer Craft World Resource Protocol.
+* A **scheme** component `ccwprp` which stands for Computer Craft World Platform Resource Protocol.
 * An **authority** component consisting of
     * a **host** subcomponent consisting of a registered name (e.g. `turtle` (typically the inventory), `world` (of minecraft), `storage`, `shop`)
     * an optional **port** subcomponent (e.g. to identify which turtle (by `computer id`))
@@ -23,12 +23,12 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
     * **key** defined as the minecraft name of the item (like e.g. `minecraft:birch_log`)
     * **value** defined as the amount of items (like e.g. `4`) that are referenced
 
-## CCW URL examples
-* `ccwrp://turtle` to locate the current turtle (i.e. the turtle that is to execute code that is based on the URL).
-* `ccwrp://turtle:29` to locate turtle with `computer id=29`.
-* `ccwrp://turtle?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
-* `ccwrp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
-* `ccwrp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
-* `ccwrp://shop` to locate the Shop.
+## CCWP URL examples
+* `ccwprp://turtle` to locate the current turtle (i.e. the turtle that is to execute code that is based on the URL).
+* `ccwprp://turtle:29` to locate turtle with `computer id=29`.
+* `ccwprp://turtle?minecraft:birch_log=3&minecraft:torch=5` to locate `3` `minecraft:birch_log`'s and `5` `minecraft:torch`'s within the inventory of the current turtle.
+* `ccwprp://world/x=12/y=12/z=1/` to locate the [location]() `{x=12, y=12, z= 1}` in the minecraft world.
+* `ccwprp://storage/silo1/7` to locate chest `7` within site `silo1` in the Storage.
+* `ccwprp://shop` to locate the Shop.
 
-Note that the above examples are in the URI string notation format. We might however chose to implement a URL in terms of a lua table consisting of an array of the various URI (sub)components as `{key = value}` pair, i.e. e.g. `url = {scheme="ccwrp", authority="world", path={x=12, y=12, z= 1}, query={"minecraft:torch"=5, "minecraft:birch_log"=3}}`.
+Note that the above examples are in the URI string notation format. We might however chose to implement a URL in terms of a lua table consisting of an array of the various URI (sub)components as `{key = value}` pair. For example we could have `url = {scheme="ccwprp", authority="world", path={x=12, y=12, z= 1}, query={"minecraft:torch"=5, "minecraft:birch_log"=3}}` where likely the scheme is omitted as it is implicit within CCWP.
