@@ -23,3 +23,6 @@ to produce 1 `minecraft:torch` from several `minecraft:birch_log` in a similar w
 to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`
 
 # How to resolve this challenge?
+The key of this challenge probably lies in the "availability" of the ingredients. 
+
+...
