@@ -62,7 +62,7 @@ The `requesting code` does a call
 7. if it does find a path it will obtain all ingredients from the `ingredientURL`
 8. after that it will apply the recipe steps in the correct order to finally produce the requested item
 
-* What is needed to make this work?
+# What is needed to make this work?
 As said `requesting code` needs to have (or be able to obtain) an `ingredientURL` that it supplies to `ProduceItem`.
 
 Furthermore `ProduceItem` needs to have access to two services:
