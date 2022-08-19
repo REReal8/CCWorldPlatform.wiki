@@ -26,12 +26,20 @@ to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`
 The key of this challenge probably lies in were the **ingredients** are comming from.
 
 We want the requesting code 
-* to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`
-* without it knowing <ins>which</ins> ingredients are needed (as we want this to be internal information of the factory)
+* to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`.
+* without it knowing <ins>which</ins> ingredients are needed (as we want this to be internal information of the factory).
 
 At the same time we want the factory `ProduceItem` service code
-* to be able to produce an item <ins>from</ins> ingredients base on one (or more) of it recipe's 
-* without it knowing <ins>where</ins> the ingredients are located.
+* to be able to produce an item <ins>from</ins> ingredients base on one (or more) of it recipe's.
+* without it knowing <ins>where</ins> the ingredients are "located".
 
-The `ProduceItem` service does need a way to <ins>get</ins> the ingredients such that it can produce the item.
+The `ProduceItem` code does need a way to <ins>get</ins> the ingredients such that it can produce the item.
+
+# How to get the ingredients?
+So how can the `ProduceItem` code <ins>get</ins> ingredients without it knowing <ins>where</ins> they are "located" and without the requesting code <ins>which</ins> are needed?
+
+What is needed to do this is have some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a service for finding ingredients.
+
+
+
 
