@@ -3,7 +3,7 @@ The factory offers functionality to produce an item from ingredients based on re
 
 It will sometimes occur that no direct crafting/ smelting recipe from the available ingredients exists but that multiple consecutive steps are required to produce the item.
 
-How could we implement logic to resolve this? Ideally we could do so in such a way that the requester of the item (i.e. the code that calls the `ProduceItem` service of the `enterprise_factory`) does not have to distinquish between an item for which the factory has a direct recipe from "available" ingredients and one for which it has not.
+How could we implement logic to resolve this? Ideally we could do so in such a way that the requesting code (i.e. the (?enterprise) code that calls the `ProduceItem` service of the `enterprise_factory`) of the item does not have to distinquish between an item for which the factory has a direct recipe from "available" ingredients and one for which it has not.
 
 ### Example: Producing `minecraft:torch` from `minecraft:birch_log`
 For example with only log's available it is possible to produce a torche by consecutively applying the following 4 recipe steps.
@@ -23,6 +23,15 @@ to produce 1 `minecraft:torch` from several `minecraft:birch_log` in a similar w
 to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`
 
 # How to resolve this challenge?
-The key of this challenge probably lies in the "availability" of the ingredients. 
+The key of this challenge probably lies in were the ingredients are comming from.
 
-...
+We want the requesting code 
+* to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`
+* without it knowing which ingredients are needed (as we want this to be internal information of the factory)
+
+At the same time we want the factory `ProduceItem` service
+* to be able to produce an item from ingredients base on one of it recipe's 
+* without it knowing were the ingredients are located.
+
+The `ProduceItem` service does need a way to get the ingredients.
+
