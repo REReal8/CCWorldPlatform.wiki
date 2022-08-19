@@ -71,6 +71,6 @@ Furthermore `ProduceItem` needs to have access to two services:
 
 It depends on the version of the Factory site what the local `produceIngredientURL` is. For the simple (v0 en v1) versions it should be (the inventory of) the turtle that will/ should perform the actual producing (crafting or smelting). For a more higher level Factory site it is expected that intermediate chests (local) to the Factory site are used. For a huge Factory site a (local) Storage might even be more appropriate.
 
-It needs to be determined what is the best enterprise (an existing or a new one?) to offer the two services. Possible name and syntax of them are
-1. `ItemsAvailableAt(itemQueryURL)`
-2. `TransportItemsFromTo(fromItemQueryURL, toItemURL)`
+There needs to be an enterprise that can offer at least these two services. The current idea is to create a new enterprise "Item Service Provider" (i.e. `enterprise_ISP`). Possible name and way to use these services than become
+1. `enterprise_ISP.ItemsAvailableAt(itemQueryURL)`
+2. `enterprise_ISP.TransferItemsFromTo(fromItemQueryURL, toItemURL)`
