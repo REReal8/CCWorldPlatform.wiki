@@ -45,5 +45,7 @@ What could work is to use some sort of [locator](https://www.oxfordlearnersdicti
 
 I think it is acceptable for the `requesting code` to supply the `ProduceItem code` with a `URL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. (*Note that we could also chose to have `ProduceItem code` have a generic ingredient `URL` but that would deminish the flexibility to use a different `URL` if another piece of `requesting code` would want to use a different `URL`.*)
 
+So, if the `ProduceItem` service is supplied an `URL` to locate ingredients that it needs to produce the item it does not know <ins>where</ins> they are. But by using the [URL mechnanism](Uniform-Resource-Locators) it does know how to <ins>get</ins> them.
+
 
 
