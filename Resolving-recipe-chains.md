@@ -38,17 +38,12 @@ The `ProduceItem code` does need a way to <ins>get</ins> the ingredients such th
 # How to get the ingredients?
 So how can 
 * the `ProduceItem code` <ins>get</ins> ingredients 
-* without it knowing <ins>where</ins> they are "located
+* without `ProduceItem code` knowing <ins>where</ins> they are "located
 * and without the `requesting code` <ins>which</ins> are needed?
 
 What could work is to use some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients. A way to implement this could be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
 
-I think it is acceptable for the requesting code to supply the `ProduceItem` code with a `URL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. 
-
-Note that We could also chose to have `ProduceItem` code somehow know 
-
-
-
+I think it is acceptable for the `requesting code` to supply the `ProduceItem code` with a `URL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. (*Note that we could also chose to have `ProduceItem code` have a generic ingredient `URL` but that would deminish the flexibility to use a different `URL` if another piece of `requesting code` would want to use a different `URL`.*)
 
 
 
