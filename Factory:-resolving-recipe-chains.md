@@ -1,7 +1,7 @@
 # The challenge of possible multiple production steps
 The Factory offers functionality to produce an item from ingredients based on recipes. Internally the factory has a list of recipes to produce items in either a crafting or smelting step.
 
-It will sometimes occur that no direct crafting/ smelting recipe from the available ingredients exists but that multiple consecutive steps are required to produce the item.
+It will sometimes occur that no direct crafting/ smelting recipe from the available ingredients exist but that multiple consecutive steps are required to produce the item.
 
 How could we implement logic to resolve this? Ideally we could do so in such a way that the `requesting code` (i.e. the (?enterprise) code that calls the `ProduceItem` service of the `enterprise_factory`) of the item does not have to distinquish between an item for which the factory has a direct recipe from "available" ingredients and one for which it has not.
 
