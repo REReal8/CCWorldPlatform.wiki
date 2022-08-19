@@ -43,13 +43,22 @@ So how can
 
 What could work is to use some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients. A way to implement this could be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
 
-I think it is acceptable for the `requesting code` to supply the `ProduceItem code` with a `URL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. (*Note that we could also chose to have `ProduceItem code` have a generic ingredient `URL` but that would deminish the flexibility to use a different `URL` if another piece of `requesting code` would want to use a different `URL`.*)
+I think it is acceptable for the `requesting code` to supply the `ProduceItem code` with an `ingredientURL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. (*Note that we could also chose to have `ProduceItem code` have a generic ingredient `ingredientURL` but that would deminish the flexibility to use a different `ingredientURL` if another piece of `requesting code` would want to use a different `ingredientURL`.*)
 
-So, if the `ProduceItem` service is supplied an `URL` to locate the ingredients it needs to produce the item it does not know <ins>where</ins> they are. But by using the [URL mechnanism](Uniform-Resource-Locators) it does know how to <ins>get</ins> them. 
+So, if the `ProduceItem` service is supplied an `ingredientURL` to locate the ingredients it needs to produce the item it does not know <ins>where</ins> they are. But by using the [URL mechnanism](Uniform-Resource-Locators) it does know how to <ins>get</ins> them. 
 
-### (again) Example: Producing `minecraft:torch` using an `ingredientURL`
+### Example: Producing `minecraft:torch` using an `ingredientURL`
 The `requesting code` does a call
 
 `enterprise_factory.ProduceItem({itemName = "minecraft:torch", itemAmount=1, ingredientURL = "some URL"}, "coreassignment.Dummy_Callback", {"some callback data"})`
+
+`ProduceItem` consecutively does the following
+1. it first looks up the recipe for a `minecraft:torch`
+2. after that it queries the `ingredientURL` for the availability of the ingredients. 
+3. if one or more ingredients are not available by the `ingredientURL` it will see if it has a recipe to produce that ingredient itself.
+4. it will then again query the `ingredientURL` for those ingredients. 
+5. these step are repeated until `ProduceItem` finds a path is to produce the item from a combination of it's recipes and ingredients to be supplied by the `ingredientURL`. 
+6. if no such path is found the service will return a failure to produce the items.
+7. if it does find a path it will 
 
 
