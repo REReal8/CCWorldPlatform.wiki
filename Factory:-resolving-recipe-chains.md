@@ -63,12 +63,10 @@ The `requesting code` does a call
 8. after that it will apply the recipe steps in the correct order to finally produce the requested item
 
 # What is needed to make this work?
-As said `requesting code` needs to have (or be able to obtain) an `ingredientURL` that it supplies to `ProduceItem`.
+As said `requesting code` needs to have (or be able to obtain) an `ingredientURL` (i.e. the "`sourceIngredientURL`") that it supplies to `ProduceItem`.
 
 Furthermore `ProduceItem` needs to have access to two services:
-* A service to check the availability of an ingredient at the requesters `ingredientURL` (i.e. the "`sourceIngredientURL`"
+* A service to check the availability of an ingredient at the requesters `sourceIngredientURL`
 * A service to obtain (<ins>get</ins>) ingredients from the requesters `sourceIngredientURL` to a local `produceIngredientURL` it wants them to be.
 
-It depends on the version of the Factory site what the local `produceIngredientURL` is. For the simple (v0 en v1) versions it should be (the inventory of) the turtle that will/ should perform the actual producing (crafting or smelting). For a more higher level Factory site it is expected that intermediate chests are used.
-
-
+It depends on the version of the Factory site what the local `produceIngredientURL` is. For the simple (v0 en v1) versions it should be (the inventory of) the turtle that will/ should perform the actual producing (crafting or smelting). For a more higher level Factory site it is expected that intermediate chests (local) to the Factory site are used. For a huge Factory site a (local) Storage might even be more appropriate.
