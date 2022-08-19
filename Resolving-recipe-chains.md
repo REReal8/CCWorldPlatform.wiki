@@ -27,11 +27,11 @@ The key of this challenge probably lies in were the ingredients are comming from
 
 We want the requesting code 
 * to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`
-* without it knowing which ingredients are needed (as we want this to be internal information of the factory)
+* without it knowing **which** ingredients are needed (as we want this to be internal information of the factory)
 
-At the same time we want the factory `ProduceItem` service
-* to be able to produce an item from ingredients base on one of it recipe's 
-* without it knowing were the ingredients are located.
+At the same time we want the factory `ProduceItem` service code
+* to be able to produce an item **from** ingredients base on one (or more) of it recipe's 
+* without it knowing **where** the ingredients are located.
 
-The `ProduceItem` service does need a way to get the ingredients.
+The `ProduceItem` service does need a way to **get** the ingredients such that it can produce the item.
 
