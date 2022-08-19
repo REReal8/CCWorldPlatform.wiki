@@ -1,5 +1,5 @@
 # The challenge of possible multiple production steps
-The factory offers functionality to produce an item from ingredients based on recipes. Internally the factory has a list of recipes to produce items in either a crafting or smelting step.
+The Factory offers functionality to produce an item from ingredients based on recipes. Internally the factory has a list of recipes to produce items in either a crafting or smelting step.
 
 It will sometimes occur that no direct crafting/ smelting recipe from the available ingredients exists but that multiple consecutive steps are required to produce the item.
 
