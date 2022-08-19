@@ -5,8 +5,8 @@ It will sometimes occur that no direct crafting/ smelting recipe from the availa
 
 How could we implement logic to resolve this? Ideally we could do so in such a way that the `requesting code` (i.e. the (?enterprise) code that calls the `ProduceItem` service of the `enterprise_factory`) of the item does not have to distinquish between an item for which the factory has a direct recipe from "available" ingredients and one for which it has not.
 
-### Example: Producing `minecraft:torch` from `minecraft:birch_log`
-For example with only log's available it is possible to produce a torche by consecutively applying the following 4 recipe steps.
+### Example: Producing `minecraft:torch`
+For example with only log's available it is possible to produce a torch by consecutively applying the following 4 recipe steps.
 * log => planks (crafting recipe)
 * planks -> sticks (crafting recipe)
 * log => charcoal (smelting recipe)
@@ -20,10 +20,10 @@ to produce 1 `minecraft:torch` from several `minecraft:birch_log` in a similar w
 
 `enterprise_factory.ProduceItem({itemName = "minecraft:furnance", itemAmount=1}, "coreassignment.Dummy_Callback", {"some callback data"})`
 
-to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`
+to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`.
 
 # How to resolve this challenge?
-The key of this challenge probably lies in were the **ingredients** are comming from.
+The key of this challenge probably lies in *locating* the **ingredients**.
 
 We want the `requesting code` 
 * to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`.
@@ -47,7 +47,9 @@ I think it is acceptable for the `requesting code` to supply the `ProduceItem co
 
 So, if the `ProduceItem` service is supplied an `URL` to locate the ingredients it needs to produce the item it does not know <ins>where</ins> they are. But by using the [URL mechnanism](Uniform-Resource-Locators) it does know how to <ins>get</ins> them. 
 
+### (again) Example: Producing `minecraft:torch` using an `ingredientURL`
+The `requesting code` does a call
 
-
+`enterprise_factory.ProduceItem({itemName = "minecraft:torch", itemAmount=1, ingredientURL = "some URL"}, "coreassignment.Dummy_Callback", {"some callback data"})`
 
 
