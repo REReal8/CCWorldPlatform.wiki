@@ -40,7 +40,7 @@ So how can the `ProduceItem` code <ins>get</ins> ingredients without it knowing 
 
 What is needed to do this is have some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients.
 
-A way to implement this can be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
+A way to implement this could be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
 
 
 
