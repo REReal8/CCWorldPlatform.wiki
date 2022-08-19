@@ -2,7 +2,7 @@ The factory offers functionality to produce an item from ingredients based on re
 
 It will sometimes occur that no direct crafting/ smelting recipe from the available ingredients exists but that multiple consecutive steps are required to produce the item.
 
-How could we implement logic to resolve this? Ideally we could do so in such a way that the requester of the item (i.e. the code that calls the `ProduceItem` service of the `enterprise_factory`) does not have to distinquish between an item for which the factory has a recipe and one for which it has not.
+How could we implement logic to resolve this? Ideally we could do so in such a way that the requester of the item (i.e. the code that calls the `ProduceItem` service of the `enterprise_factory`) does not have to distinquish between an item for which the factory has a direct recipe from "available" ingredients and one for which it has not.
 
 ### Example: Producing `minecraft:torch` from `minecraft:birch_log`
 For example with only log's available it is possible to produce a torche by consecutively applying the following 4 recipe steps.
