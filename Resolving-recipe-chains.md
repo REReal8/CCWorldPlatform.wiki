@@ -38,7 +38,9 @@ The `ProduceItem` code does need a way to <ins>get</ins> the ingredients such th
 # How to get the ingredients?
 So how can the `ProduceItem` code <ins>get</ins> ingredients without it knowing <ins>where</ins> they are "located" and without the requesting code <ins>which</ins> are needed?
 
-What is needed to do this is have some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a means for finding ingredients.
+What is needed to do this is have some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients.
+
+A way to implement this can be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
 
 
 
