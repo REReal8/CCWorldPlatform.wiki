@@ -41,7 +41,7 @@ So how can
 * without `ProduceItem code` knowing <ins>where</ins> they are "located
 * and without the `requesting code` <ins>which</ins> are needed?
 
-What could work is to use some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients. A way to implement this could be by using the concept of *Uniform Resource Locator's* as [described on this wiki](Uniform-Resource-Locators).
+What could work is to use some sort of [locator](https://www.oxfordlearnersdictionaries.com/definition/english/locator?q=locator), i.e. a generic mechanism for finding ingredients. A way to implement this could be by using the concept of *Uniform Resource Locator's* as [described on this wiki page](Uniform-Resource-Locators).
 
 I think it is acceptable for the `requesting code` to supply the `ProduceItem code` with an `ingredientURL` locating <ins>where</ins> ingredients can be retrieved. After all it wants something (an item) to be produced and it is known (from the definition of) the Factory `ProduceItem` service that ingredients are needed to do so. It just does not want to know <ins>which</ins> ingredients but it could know <ins>where</ins> they can be retrieved. (*Note that we could also chose to have `ProduceItem code` have a generic ingredient `ingredientURL` but that would deminish the flexibility to use a different `ingredientURL` if another piece of `requesting code` would want to use a different `ingredientURL`.*)
 
