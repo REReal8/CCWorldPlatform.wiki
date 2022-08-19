@@ -23,15 +23,15 @@ to produce 1 `minecraft:torch` from several `minecraft:birch_log` in a similar w
 to produce 1 `minecraft:furnance` from 8 `minecraft:cobblestone`
 
 # How to resolve this challenge?
-The key of this challenge probably lies in were the ingredients are comming from.
+The key of this challenge probably lies in were the **ingredients** are comming from.
 
 We want the requesting code 
 * to be able to request the production of an item by means of one `enterprise_factory` service `ProduceItem`
-* without it knowing **which** ingredients are needed (as we want this to be internal information of the factory)
+* without it knowing <ins>which</ins> ingredients are needed (as we want this to be internal information of the factory)
 
 At the same time we want the factory `ProduceItem` service code
-* to be able to produce an item **from** ingredients base on one (or more) of it recipe's 
-* without it knowing **where** the ingredients are located.
+* to be able to produce an item <ins>from</ins> ingredients base on one (or more) of it recipe's 
+* without it knowing <ins>where</ins> the ingredients are located.
 
-The `ProduceItem` service does need a way to **get** the ingredients such that it can produce the item.
+The `ProduceItem` service does need a way to <ins>get</ins> the ingredients such that it can produce the item.
 
