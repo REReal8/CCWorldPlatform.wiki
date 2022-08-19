@@ -67,7 +67,8 @@ As said `requesting code` needs to have (or be able to obtain) an `ingredientURL
 
 Furthermore `ProduceItem` needs to have access to two services:
 * A service to check the availability of an ingredient at the requesters `ingredientURL` (i.e. the "`sourceIngredientURL`"
-* A service to obtain (<ins>get<\ins>) ingredients from the requesters `sourceIngredientURL` to a local `prodectionIngredientURL` it wants them to be.
+* A service to obtain (<ins>get</ins>) ingredients from the requesters `sourceIngredientURL` to a local `produceIngredientURL` it wants them to be.
 
+It depends on the version of the Factory site what the local `produceIngredientURL` is. For the simple (v0 en v1) versions it should be (the inventory of) the turtle that will/ should perform the actual producing (crafting or smelting). For a more higher level Factory site it is expected that intermediate chests are used.
 
 
