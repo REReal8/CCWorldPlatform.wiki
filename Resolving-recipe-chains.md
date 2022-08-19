@@ -55,10 +55,12 @@ The `requesting code` does a call
 `ProduceItem` consecutively does the following
 1. it first looks up the recipe for a `minecraft:torch`
 2. after that it queries the `ingredientURL` for the availability of the ingredients. 
-3. if one or more ingredients are not available by the `ingredientURL` it will see if it has a recipe to produce that ingredient itself.
-4. it will then again query the `ingredientURL` for those ingredients. 
-5. these step are repeated until `ProduceItem` finds a path is to produce the item from a combination of it's recipes and ingredients to be supplied by the `ingredientURL`. 
+3. if one or more ingredients are not available by the `ingredientURL` it will lookup a recipe to produce those ingredient itself
+4. it will then query the `ingredientURL` for those ingredients. 
+5. these step are repeated until `ProduceItem` finds a path is to produce the item (from a combination of it's recipes and ingredients to be supplied by the `ingredientURL`.)
 6. if no such path is found the service will return a failure to produce the items.
-7. if it does find a path it will 
+7. if it does find a path it will obtain all ingredients from the `ingredientURL`
+8. after that it will apply the recipe steps in the correct order to finally produce the requested item
+
 
 
