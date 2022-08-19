@@ -62,5 +62,12 @@ The `requesting code` does a call
 7. if it does find a path it will obtain all ingredients from the `ingredientURL`
 8. after that it will apply the recipe steps in the correct order to finally produce the requested item
 
+* What is needed to make this work?
+As said `requesting code` needs to have (or be able to obtain) an `ingredientURL` that it supplies to `ProduceItem`.
+
+Furthermore `ProduceItem` needs to have access to two services:
+* A service to check the availability of an ingredient at the requesters `ingredientURL` (i.e. the "`sourceIngredientURL`"
+* A service to obtain (<ins>get<\ins>) ingredients from the requesters `sourceIngredientURL` to a local `prodectionIngredientURL` it wants them to be.
+
 
 
