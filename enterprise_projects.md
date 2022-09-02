@@ -14,7 +14,7 @@ A project is a pre-definded sequence of services (of an enterprise) that is exec
 ## Service function format
 A sync service that is used in the projectDefinition should have this format:
 
-    function ServiceFunction(serviceData)
+    function ServiceFunction_SSrv(serviceData)
        -- This public sync service <description of what it does>
        --
        -- Parameters
@@ -30,7 +30,7 @@ A sync service that is used in the projectDefinition should have this format:
 
 An async service that is used in the projectDefinition should have this format:
 
-    function ServiceFunction(serviceData, callbackFunction, callbackData)
+    function ServiceFunction_ASrv(serviceData, callbackFunction, callbackData)
        -- This public async service <description of what it does>
        --
        -- Parameters
