@@ -86,7 +86,7 @@ Queries can (will) be used in assignments _(hence consider moving this descripti
 
 It is recommended that function name should reflect that it is a question, e.g.
 
-    function IsThisAndThatSo(queryData)
+    function IsThisAndThatSo_QSrv(queryData)
 
 # Examples
 ## Project definition
