@@ -18,14 +18,20 @@ A sync service that is used in the projectDefinition should have this format:
        -- This public sync service <description of what it does>
        --
        -- Parameters
-       --    serviceData - (table) data the service needs to execute
+       --    serviceData       - (table) data the service needs to execute
        --
        -- Return value:
-       --    (table) with results of the service
+       --                      - (table)
+       --       success        - (boolean) whether the service was executed successfull
+       --       <other values> - (?) optional other values
 
        -- implementation
 
-       return serviceResults -- (table)
+       local serviceResults = {
+           success = true,
+           -- optional other return values
+       }
+       return serviceResults 
     end
 
 An async service that is used in the projectDefinition should have this format:
@@ -33,25 +39,35 @@ An async service that is used in the projectDefinition should have this format:
     function ServiceFunction_ASrv(serviceData, callbackFunction, callbackData)
        -- This public async service <description of what it does>
        --
-       -- Parameters
-       --    serviceData      - (table) data the service needs to execute
-       --    callbackFunction - (string) function name to call once the service is done
-       --    callbackData     - (table) data to supply to callback
-       --
        -- Return value:
-       --    nil              - (nil) ignored
+       --    nil
+       --
+       -- Async service return value (to callback):
+       --                         - (table)
+       --         success         - (boolean) whether the service was executed successfull
+       --         <other values>  - (?) optional other values
+       -- 
+       -- Parameters
+       --    serviceData          - (table) data the service needs to execute
+       --    callback             - (string) name of function to call once the service is done
+       --    callbackData         - (table) data to supply to callback function
+       --
 
        -- implementation       
     end
 
 where at some point the service should cause the call of
 
-    callbackFunction(callbackData, serviceResults) -- (table) with results of the service
+    local serviceResults = {
+        success = true,
+        -- optional other return values
+    }
+    callbackFunction(callbackData, serviceResults)
 
 ## Query function format
 Queries can (will) be used in assignments _(hence consider moving this description elsewhere)_ to check a condition. They are a sync function that should take 1 table parameter and return true or false.
 
-    function QueryFunction(queryData)
+    function QueryFunction_SQry(queryData)
        -- This public sync function answers the question if <description of what it does>
        --
        -- Parameters
@@ -62,6 +78,9 @@ Queries can (will) be used in assignments _(hence consider moving this descripti
 
        -- implementation
 
+       local serviceResults = {
+           success = true,
+       }
        return serviceResults -- (table)
     end
 
