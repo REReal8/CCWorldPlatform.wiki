@@ -4,12 +4,13 @@ A project is a pre-definded sequence of services (of an enterprise) that is exec
 # Usage
 ## Starting a project
 
-    local projectDefinition = { }                -- (table) project definition (see below)
-    local projectInputData = { }                 -- (table) project data
     local callbackFunction = "aFile.A_Callback"  -- (string) a callback function
     local callbackData = { }                     -- (table) callback function data
-
-    enterprise_projects.StartProject(projectDefinition, projectInputData, callbackFunction, callbackData)
+    local serviceData = {
+        projectDefinition = { },                 -- (table) project definition (see below)
+        projectInputData = { },                  -- (table) project data
+    }
+    enterprise_projects.StartProject_ASrv(serviceData, callbackFunction, callbackData)
 
 ## Service function format
 A sync service that is used in the projectDefinition should have this format:
