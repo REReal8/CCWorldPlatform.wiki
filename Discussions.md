@@ -1,4 +1,4 @@
-# To discus 1-10-2022
+# To discuss 1-10-2022
 Possible discussion topics:
 * Bring G up-to-date on developments in last 1.5 month by R.
 * Extend enterprise_projects
