@@ -36,6 +36,10 @@ The URL syntax is defined by using the following [URI](https://en.wikipedia.org/
 Note that the above examples are in the URI string notation format. We have however chosen to implement a URL in terms of a lua table consisting of an array of the various URI (sub)components as `{key = value}` pair. For example we have `url = {scheme="ccwprp", authority="world", path={x=12, y=12, z= 1}, query={"minecraft:torch"=5, "minecraft:birch_log"=3}}` where the scheme is hidden as it is implicit within CCWP.
 
 ## CCWP Resource types
-Although URL's within CCWP originate from the need to locate *items*, the concept of a uRl is broader and can be used to locate any Resource. Currently within CCWP we identify ("locate") these Resource types with URL's
-* Minecraft Items (e.g. `3` `minecraft:birch_log`'s or `5` `minecraft:torch`'s)
-* Hosts, typically an CCW enterprise (e.g. a turtle, chest, storage or factory)
+Although URL's within CCWP originate from the need to locate **items**, the concept of a uRl is broader and can be used to locate any **resource**. Currently within CCWP we identify ("locate") these Resource types with URL's
+* Minecraft **Items** (e.g. `3` `minecraft:birch_log`'s or `5` `minecraft:torch`'s (or a combination of different items))
+* **Host**, typically an CCW enterprise (e.g. a turtle, chest, storage or factory)
+
+It is recommended for the name of a LUA variable representing a URL to depict the **resource type** it is locating, examples are
+* `destinationHostLocator` or `materialsHostLocator` for an **Host** resource and
+* `queryItemsLocator` or `materialsItemsLocator` for an **Items** resource.
