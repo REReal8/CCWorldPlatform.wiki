@@ -6,9 +6,14 @@ Possible discussion topics:
 >* [resolving recipe chains](Factory-resolving-recipe-chains) as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
 >* Additional new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic `Item Service Hosts` (ISH's) and more)
 >* assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
-* Extend enterprise_projects
+>* naming conventions
+>* improvements to enterprise_projects
+>>* method StartProject_ASrv is now a proper service itself
+* Further extend enterprise_projects
 >* current projects are sort of defined as executing a sequence of projects steps.
 >* we however might also be able to
+>>* make it mandatory for a project step to return `{success = true}` or `{success = false}`
+>>* allow for indexing a table, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
 >>* optionally add steps in parallel
 >>* execute steps depending on certain conditions ("if" xxx "then" yyy (and also "else"?)
 >>* repetitions of steps ("for" loop? "while"?)
