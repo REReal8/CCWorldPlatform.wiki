@@ -3,7 +3,7 @@ Possible discussion topics:
 * Bring G up-to-date on developments in last 1.5 month by R.
 >* lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 >* URL's and URL types (see [decription on this wiki page](Uniform-Resource-Locators))
->* [resolving recipe chains]() as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
+>* [resolving recipe chains](Factory:-resolving-recipe-chains) as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
 >* Additional new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic `Item Service Hosts` (ISH's))
 >* assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
 * Extend enterprise_projects
