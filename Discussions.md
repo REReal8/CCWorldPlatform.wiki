@@ -15,6 +15,7 @@ Possible discussion topics:
 >>* look into the broader topic of futures & promises and adopt such a syntax
 * (re)write `enterprise_storage` to use URL's (see as examples `enterprise_construction` and `enterprise_factory` how this can be done) and possibly for it to use `enterprise_chests`
 * (re)write `enterprise_wood` to use URL's
+* write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
 
 # Discussed 11-8-2022
 
