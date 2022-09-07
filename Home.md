@@ -1,1 +1,1 @@
-Welcome to the Computer Craft World (CCW) wiki!
+Welcome to the Computer Craft World Platform (CCWP) wiki!
