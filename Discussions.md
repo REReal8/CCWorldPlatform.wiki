@@ -1,6 +1,7 @@
 # To discuss 1-10-2022
 Possible discussion topics:
 * Bring G up-to-date on developments in last 1.5 month by R.
+>* lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 >* URL's and URL types
 >* New enterprises: `enterprise_isp`, `enterprise_turtle` and `enterprise_chests`
 * Extend enterprise_projects
@@ -12,6 +13,8 @@ Possible discussion topics:
 >* solution ideas
 >>* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
 >>* look into the broader topic of futures & promises and adopt such a syntax
+* (re)write `enterprise_storage` to use URL's (see as examples `enterprise_construction` and `enterprise_factory` how this can be done) and possibly for it to use `enterprise_chests`
+* (re)write `enterprise_wood` to use URL's
 
 # Discussed 11-8-2022
 
