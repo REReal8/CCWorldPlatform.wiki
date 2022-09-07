@@ -4,6 +4,7 @@ Possible discussion topics:
 >* lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 >* URL's and URL types
 >* New enterprises: `enterprise_isp`, `enterprise_turtle` and `enterprise_chests`
+>* assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
 * Extend enterprise_projects
 >* current projects are sort of defined as executing a sequence of projects steps.
 >* we however might also be able to
