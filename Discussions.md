@@ -2,7 +2,7 @@
 Possible discussion topics:
 * Bring G up-to-date on developments in last 1.5 month by R.
 >* URL's and URL types
->* ... 
+>* New enterprises: `enterprise_isp`, `enterprise_turtle` and `enterprise_chests`
 * Extend enterprise_projects
 >* current projects are sort of defined as executing a sequence of projects steps.
 >* we however might also be able to
