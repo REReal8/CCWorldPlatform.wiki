@@ -1,6 +1,9 @@
 # To discuss 1-10-2022
 Possible discussion topics:
 * Bring G up-to-date on developments in last 1.5 month by R.
+>* URL's
+>>* URL types
+>* ... 
 * Extend enterprise_projects
 >* current projects are sort of defined as executing a sequence of projects steps.
 >* we however might also be able to
