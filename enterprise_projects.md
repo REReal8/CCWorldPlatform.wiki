@@ -111,20 +111,16 @@ with `sequence` defined by
           dataElN
        },
     }
-with `step` defined by
+with each `step` defined by
 
     { stepName = "...", async = [true|false], stepDataDef = {
        dataEl1,
        ...,
        dataElN
     }}
-with `dataEl` defined by
+with each `dataEl` defined by
 
     { keyDef = "...", sourceStepNr = n, sourceKeyDef = "..." },
-
-
-Using [Wirth Syntax Notation](https://en.wikipedia.org/wiki/Wirth_syntax_notation) the syntax of a Project (Definition) is as follows
-
 
 ## Examples
 
