@@ -120,7 +120,7 @@ with each `step` defined by
     }}
 with each `dataEl` defined by
 
-    { keyDef = "...", sourceStepNr = n, sourceKeyDef = "..." },
+    { keyDef = "...", valueSource = n, keyDefSource = "..." },
 
 ## Examples
 
