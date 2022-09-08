@@ -7,6 +7,7 @@ Possible discussion topics:
 >* Additional new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic `Item Service Hosts` (ISH's) and more)
 >* assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
 >* naming conventions
+>* commenting conventions
 >* improvements to enterprise_projects
 >>* method StartProject_ASrv is now a proper service itself
 * Further extend enterprise_projects
