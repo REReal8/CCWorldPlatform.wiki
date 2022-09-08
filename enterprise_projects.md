@@ -1,7 +1,7 @@
 # Project
 A project is a pre-definded sequence of services (of an enterprise) that is executed by the enterprise_projects. 
 
-# Usage
+# Project Usage
 ## Starting a project
 
     local callbackFunction = "aFile.A_Callback"  -- (string) a callback function
@@ -89,8 +89,44 @@ It is recommended that function name should reflect that it is a question, e.g.
 
     function IsThisAndThatSo_QSrv(queryData)
 
-# Examples
-## Project definition
+# Project Definition
+## Syntax
+A project is defined by the following semi-code
+
+    projectDef = sequence
+
+(currently a project can only consist of a sequence element)
+
+with `sequence` defined by
+
+    sequence      = { 
+       steps      = { 
+          step1, 
+          ..., 
+          stepN
+       },
+       returnData = { 
+          dataEl1, 
+          ...,
+          dataElN
+       },
+    }
+with `step` defined by
+
+    { stepName = "...", async = [true|false], stepDataDef = {
+       dataEl1,
+       ...,
+       dataElN
+    }}
+with `dataEl` defined by
+
+    { keyDef = "...", sourceStepNr = n, sourceKeyDef = "..." },
+
+
+Using [Wirth Syntax Notation](https://en.wikipedia.org/wiki/Wirth_syntax_notation) the syntax of a Project (Definition) is as follows
+
+
+## Examples
 
     local projectBlueprints = {
         CreateNewWorld = {
@@ -132,6 +168,8 @@ It is recommended that function name should reflect that it is a question, e.g.
             returnData = {""},
         },
     }
+
+# Other Examples
 
 ## project running data
     dht.projects.[projectid] = {
