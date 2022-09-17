@@ -75,7 +75,7 @@ Queries can (will) be used in assignments _(hence consider moving this descripti
        --    queryData- (table) data the query needs to answer the question
        --
        -- Return value:
-       --    (boolean) wether the answer to the question is true or false
+       --    (boolean) whether the answer to the question is true or false
 
        -- implementation
 
