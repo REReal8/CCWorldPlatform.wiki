@@ -26,10 +26,10 @@ These are the currently foreseen Item Hosts:
 | --------------------- |:-------:|:------:|:--------:|
 | enterprise_turtle     | yes     | yes    | no       |
 | enterprise_chests     | yes     | yes    | no       |
-| enterprise_storage    | yes     | yes    | no       |
+| _enterprise_storage_  | yes     | yes    | no       |
 | enterprise_shop       | yes     | no     | no       |
 | enterprise_factory    | no      | no     | yes      |
-| enterprise_wood       | no      | no     | yes      |
+| _enterprise_wood_     | no      | no     | yes      |
 
 
 
