@@ -10,6 +10,7 @@ Possible discussion topics:
 * commenting conventions
 * improvements to enterprise_projects
 >* method StartProject_ASrv is now a proper service itself
+>* provisions for getting and setting fields
 
 ## Further extend enterprise_projects
 * current projects are sort of defined as executing a sequence of projects steps.
