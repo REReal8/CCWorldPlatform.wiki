@@ -4,7 +4,7 @@ Possible discussion topics:
 * lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 * URL's and URL types (see [decription on this wiki page](Uniform-Resource-Locators))
 * [resolving recipe chains](Factory-resolving-recipe-chains) as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
-* [Item Hosts](Item-Hosts:-Item-Source,-Item-Store-and-Item-Producer, i.e. Item Source, Item Store and Item Producer
+* [Item Hosts](Item-Hosts:-Item-Source,-Item-Store-and-Item-Producer), i.e. Item Source, Item Store and Item Producer
 * Additional new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic `Item Service Hosts` (ISH's) and more)
 * assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
 * design decisions/ guidelines & naming conventions
