@@ -11,6 +11,7 @@ Possible discussion topics:
 * improvements to enterprise_projects
 >* method StartProject_ASrv is now a proper service itself
 >* provisions for getting and setting fields
+* `enterprise_shop` (initial implementation)
 
 ## Further extend enterprise_projects
 * current projects are sort of defined as executing a sequence of projects steps.
