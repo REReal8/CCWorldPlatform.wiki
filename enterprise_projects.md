@@ -13,6 +13,8 @@ A project is a pre-definded sequence of services (of an enterprise) that is exec
     enterprise_projects.StartProject_ASrv(serviceData, callbackFunction, callbackData)
 
 ## Service function format
+
+### Sync services
 A sync service that is used in the projectDefinition should have this format:
 
     function ServiceFunction_SSrv(serviceData)
@@ -35,6 +37,7 @@ A sync service that is used in the projectDefinition should have this format:
        return serviceResults 
     end
 
+### Async services
 An async service that is used in the projectDefinition should have this format:
 
     function ServiceFunction_ASrv(serviceData, callbackFunction, callbackData)
@@ -65,8 +68,8 @@ where at some point the service should cause the call of
     }
     callbackFunction(callbackData, serviceResults)
 
-## Query function format
-Queries can (will) be used in assignments _(hence consider moving this description elsewhere)_ to check a condition. They are a sync function that should take 1 table parameter and return true or false.
+### Query functions
+Queries can (will) be used in assignments _(hence consider moving this description elsewhere)_ to check a condition. They are a sync services that should take 1 table parameter and return true or false.
 
     function QueryFunction_QSrv(queryData)
        -- This public sync function answers the question if <description of what it does>
