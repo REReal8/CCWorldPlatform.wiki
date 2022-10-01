@@ -43,6 +43,7 @@ Possible discussion topics:
 * (possibly) implement it using chests of `enterprise_chests`
 
 ## Other things to do
+* see if we can make code less verbose, e.g. could we somehow combine function descriptions with input checks into one?
 * write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
 * extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
 * see all ToDo comments in code
