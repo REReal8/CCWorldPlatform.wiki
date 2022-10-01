@@ -28,12 +28,22 @@ Possible discussion topics:
 >* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
 >* look into the broader topic of futures & promises and adopt such a syntax
 
-## (re)write `enterprise_wood` to
+## further strip `enterprise_colonization` and `role_settler` (RE)
+* remove refueling
+* remove forest code
+
+## write `enterprise_fuels` + adopt coreassignment (RE)
+* implement method `refuelMe(smallestFuelNeededForAssignment)` 
+>* in the implementation consider fuelLevels
+* in assignment loop call refuelMe
+
+## (re)write `enterprise_wood` to (RE)
 * implement it as a Producer
 * user proper convention of a Service arguments (see [Service function format](enterprise_projects#service-function-format))
 * use URL's (see as examples `enterprise_construction` and `enterprise_factory` how this can be done)
+* consider enterprise_birch_forest
 
-## (re)write `enterprise_storage` to 
+## (re)write `enterprise_storage` to (GC)
 * implement it as both a Supplier and Storage
 * have it be a relay to (multiple) other (more basic) Suppliers and Storages (i.e. `enterprise_turtle`, `enterprise_chests` and `enterprise_storage_silo`)
 * user proper convention of Service arguments
