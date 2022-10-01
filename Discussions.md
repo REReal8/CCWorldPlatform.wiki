@@ -1,7 +1,9 @@
 # To discuss 1-10-2022
 Possible discussion topics:
 ## Bring G up-to-date on developments in last 1.5 month by R.
-* basic approach used: keep CreateNewWorld/Settle working while generalizing and splitting of it's steps into general concepts/ code (enterprises etc)
+* basic approach used
+>* keep CreateNewWorld/Settle working while generalizing and splitting of it's steps into general concepts/ code (enterprises etc)
+>* try being precise in naming objects, variables, comments, etc
 * design decisions, guidelines, naming conventions and commenting conventions
 * lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 * URL's and URL types (see [decription on this wiki page](Uniform-Resource-Locators))
