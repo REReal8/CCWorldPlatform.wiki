@@ -4,7 +4,7 @@ Possible discussion topics:
 * basic approach used
 >* keep CreateNewWorld/Settle working while generalizing and splitting of it's steps into general concepts/ code (enterprises etc)
 >* try being precise in naming objects, variables, comments, etc
->* adopt and conform to [design decisions, guidelines, naming conventions and commenting conventions](Development-Guidelines-and-Decisions)
+>* adapt and conform to [design decisions, guidelines, naming conventions and commenting conventions](Development-Guidelines-and-Decisions)
 * lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 * URL's and URL types (see [decription on this wiki page](Uniform-Resource-Locators))
 * `enterprise_factory` and [resolving recipe chains](Factory-resolving-recipe-chains) as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
