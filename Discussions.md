@@ -43,6 +43,7 @@ Possible discussion topics:
 
 ## Other things to do
 * write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
+* extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
 * see all ToDo comments in code
 
 # Discussed 11-8-2022
@@ -52,7 +53,3 @@ Possible discussion topics:
 * rewrite enterprise_colonization (settle part) using projects (R)
 * rewrite enterprise_alchemist (R)
 * implement enterprise_shop
-
-## Things to do:
-* extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
-* rewrite enterprise_wood (G)
