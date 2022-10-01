@@ -13,6 +13,7 @@ it's (generic) Supplier and Storage services using other Suppliers and Storages.
 ## Supplier
 For an enterprise to be a Supplier it needs to implement the following services:
 
+        ItemsAvailableVia_SSrv      - providing if a set of items are available at the Supplier.
         GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
 
 ## Storage
