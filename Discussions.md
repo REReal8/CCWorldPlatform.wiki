@@ -35,7 +35,9 @@ Possible discussion topics:
 * user proper convention of a Service arguments
 * use URL's
 
-## write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
+## Other things to do
+* write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
+* see all ToDo comments in code
 
 # Discussed 11-8-2022
 
