@@ -14,6 +14,7 @@ Possible discussion topics:
 * new enterprise `enterprise_shop` (initial implementation)
 * improvements to `enterprise_projects`
 >* method StartProject_ASrv is now a proper service itself
+>* rename definition signature elements
 >* allow for indexing a field, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
 
 ## Further extend enterprise_projects
