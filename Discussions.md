@@ -12,7 +12,7 @@ Possible discussion topics:
 * new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic Suppliers and Storages and more)
 * assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
 * new enterprise `enterprise_shop` (initial implementation)
-* improvements to `enterprise_projects`
+* improvements to [`enterprise_projects`](enterprise_projects)
 >* method StartProject_ASrv is now a proper service itself
 >* rename definition signature elements
 >* allow for indexing a field, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
