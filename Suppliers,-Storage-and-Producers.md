@@ -1,7 +1,7 @@
-# Item Host Types
-Item Hosts are enteprises that offer certain services on minecraft items.
+# Enterprises offering services for minecraft items
+Most enterprises offer services on minecraft items. 
 
-There are 3 different types of Item Hosts
+We identify the following different type of item-service-offering enterprises
 
 ## Supplier
 For an enterprise to be a Supplier it needs to implement the following services:
