@@ -11,17 +11,16 @@ Possible discussion topics:
 * commenting conventions
 * improvements to enterprise_projects
 >* method StartProject_ASrv is now a proper service itself
->* provisions for getting and setting fields
+>* allow for indexing a field, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
 * `enterprise_shop` (initial implementation)
 
 ## Further extend enterprise_projects
 * current projects are sort of defined as executing a sequence of projects steps.
-* we however might also be able to
+* we however likely also want to
 >* make it mandatory for a project step to return `{success = true}` or `{success = false}`
->* allow for indexing a table, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
 >* optionally add steps in parallel
->* execute steps depending on certain conditions ("if" xxx "then" yyy (and also "else"?)
->* repetitions of steps ("for" loop? "while"?)
+>* execute steps depending on certain conditions (`if xxx then yyy` (and also `else`?)
+>* repetitions of steps (`for` and `while` loop?)
 * solution ideas
 >* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
 >* look into the broader topic of futures & promises and adopt such a syntax
