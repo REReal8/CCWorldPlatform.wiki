@@ -17,17 +17,6 @@ Possible discussion topics:
 >* rename definition signature elements
 >* allow for indexing a field, i.e. to be able to use `aTable.aRecord` notation in a projectDefinition
 
-## Further extend enterprise_projects
-* current projects are sort of defined as executing a sequence of projects steps.
-* we however likely also want to
->* make it mandatory for a project step to return `{success = true}` or `{success = false}`
->* optionally add steps in parallel
->* execute steps depending on certain conditions (`if xxx then yyy` (and also `else`?)
->* repetitions of steps (`for` and `while` loop?)
-* solution ideas
->* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
->* look into the broader topic of futures & promises and adopt such a syntax
-
 ## further strip `enterprise_colonization` and `role_settler` (RE)
 * remove refueling
 * remove forest code
@@ -49,9 +38,20 @@ Possible discussion topics:
 * user proper convention of Service arguments
 * use URL's
 
-## (re)write `enterprise_storage_silo` to
-* rename it to site_silo
+## (re)write `enterprise_storage_silo` to (GC)
+* rename it to enterprise_silo
 * (possibly) implement it using chests of `enterprise_chests`
+
+## Further extend enterprise_projects
+* current projects are sort of defined as executing a sequence of projects steps.
+* we however likely also want to
+>* make it mandatory for a project step to return `{success = true}` or `{success = false}`
+>* optionally add steps in parallel
+>* execute steps depending on certain conditions (`if xxx then yyy` (and also `else`?)
+>* repetitions of steps (`for` and `while` loop?)
+* solution ideas
+>* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
+>* look into the broader topic of futures & promises and adopt such a syntax
 
 ## Other things to do
 * see if we can make code less verbose, e.g. could we somehow combine function descriptions with input checks into one?
