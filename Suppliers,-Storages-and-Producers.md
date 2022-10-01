@@ -24,8 +24,8 @@ For an enterprise to be a Store it needs to implement the following services:
 ## Producer
 For an enterprise to be a Producer it needs to implement the following services:
 
+        CanProduce_QSrv             - whether the Producer can produce a specific item
         ProduceItem_ASrv            - producing multiple instances of a specific item and having them delivered at a certain item destination
-        CanProducte_QSrv            - whether the Producer can produce a specific item
 
 # Item Host Overview
 These are the currently foreseen Item Hosts:
