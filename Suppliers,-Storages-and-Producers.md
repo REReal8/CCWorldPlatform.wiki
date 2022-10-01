@@ -1,14 +1,16 @@
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
 
-We identify the following different type of item-service-offering enterprises
+We identify 3 different type of item-service-offering enterprises; Suppliers, Storages and Producers.
+
+Some enterprises implement their services in terms of these different enterprise types. The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. The `enteprise_shop` offers Supplier services using other Suppliers and Producers.
 
 ## Supplier
 For an enterprise to be a Supplier it needs to implement the following services:
 
         GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the ISH and transferred to the inventory of a turtle.
 
-## Store
+## Storage
 For an enterprise to be a Store it needs to implement the following services:
 
         PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the ISH.
