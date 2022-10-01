@@ -21,7 +21,7 @@ Possible discussion topics:
 * remove refueling
 * remove forest code
 
-## write `enterprise_fuels` + adopt coreassignment (RE)
+## write `enterprise_energy` + adopt coreassignment (RE)
 * implement method `refuelMe(smallestFuelNeededForAssignment)` 
 >* in the implementation consider fuelLevels
 * in assignment loop call refuelMe
