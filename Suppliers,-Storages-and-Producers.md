@@ -8,17 +8,17 @@ Some enterprises implement their services in terms of these different enterprise
 ## Supplier
 For an enterprise to be a Supplier it needs to implement the following services:
 
-        GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the ISH and transferred to the inventory of a turtle.
+        GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
 
 ## Storage
 For an enterprise to be a Store it needs to implement the following services:
 
-        PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the ISH.
+        PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
 ## Producer
 For an enterprise to be a Producer it needs to implement the following services:
 
-        ProduceItem_ASrv            - producing multiple instances of a specific item and having them delivered at a certain destination
+        ProduceItem_ASrv            - producing multiple instances of a specific item and having them delivered at a certain item destination
         CanProducte_QSrv            - whether the Producer can produce a specific item
 
 # Item Host Overview
