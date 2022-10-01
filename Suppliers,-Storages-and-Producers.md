@@ -1,7 +1,7 @@
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
 
-We identify 3 different type of item-service-offering enterprises; Suppliers, Storages and Producers.
+We identify 3 different type of item-service-offering enterprises; [Supplier](Suppliers,-Storages-and-Producers#supplier)s, Storages and Producers.
 
 Some enterprises implement their services in terms of these different enterprise types. The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. The `enteprise_shop` offers Supplier services using other Suppliers and Producers.
 
