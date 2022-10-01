@@ -26,14 +26,20 @@ Possible discussion topics:
 >* transform current syntax into a "sequence" step + have additional syntax for parallel, conditions and repetitions
 >* look into the broader topic of futures & promises and adopt such a syntax
 
-## (re)write `enterprise_storage` to 
+## (re)write `enterprise_wood` to
+* implement it as a Producer
 * user proper convention of a Service arguments (see [Service function format](enterprise_projects#service-function-format))
 * use URL's (see as examples `enterprise_construction` and `enterprise_factory` how this can be done)
-* possibly use `enterprise_chests`
 
-## (re)write `enterprise_wood` to
-* user proper convention of a Service arguments
+## (re)write `enterprise_storage` to 
+* implement it as both a Supplier and Storage
+* have it be a relay to (multiple) other (more basic) Suppliers and Storages (i.e. `enterprise_turtle`, `enterprise_chests` and `enterprise_storage_silo`)
+* user proper convention of Service arguments
 * use URL's
+
+## (re)write `enterprise_storage_silo` to
+* rename it to site_silo
+* (possibly) implement it using chests of `enterprise_chests`
 
 ## Other things to do
 * write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
