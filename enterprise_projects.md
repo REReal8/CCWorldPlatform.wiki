@@ -68,7 +68,7 @@ where at some point the service should cause the call of
     }
     callbackFunction(callbackData, serviceResults)
 
-### Query functions
+### Query services
 Queries can (will) be used in assignments _(hence consider moving this description elsewhere)_ to check a condition. They are a sync services that should take 1 table parameter and return true or false.
 
     function QueryFunction_QSrv(queryData)
