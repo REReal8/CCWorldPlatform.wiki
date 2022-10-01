@@ -24,14 +24,14 @@ For an enterprise to be a Producer it needs to implement the following services:
 # Item Host Overview
 These are the currently foreseen Item Hosts:
 
-| Enterprise/ Item Host | Supplier | Store  | Producer | 
-| --------------------- |:--------:|:------:|:--------:|
-| enterprise_turtle     | yes      | yes    | no       |
-| enterprise_chests     | yes      | yes    | no       |
-| _enterprise_storage_  | yes      | yes    | no       |
-| enterprise_shop       | yes      | no     | no       |
-| enterprise_factory    | no       | no     | yes      |
-| _enterprise_wood_     | no       | no     | yes      |
+| Enterprise/ Item Host | Supplier | Storarge | Producer | 
+| --------------------- |:--------:|:--------:|:--------:|
+| enterprise_turtle     | yes      | yes      | no       |
+| enterprise_chests     | yes      | yes      | no       |
+| _enterprise_storage_  | yes      | yes      | no       |
+| enterprise_shop       | yes      | no       | no       |
+| enterprise_factory    | no       | no       | yes      |
+| _enterprise_wood_     | no       | no       | yes      |
 
 
 
