@@ -3,7 +3,12 @@ Most enterprises offer services on minecraft items.
 
 We identify 3 different type of item-service-offering enterprises; [Supplier](Suppliers,-Storages-and-Producers#supplier)s, [Storage](Suppliers,-Storages-and-Producers#storage)s and [Producer](Suppliers,-Storages-and-Producers#producer)s.
 
-Some enterprises implement their services in terms of these different enterprise types. The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. The `enteprise_shop` offers it's (generic) Supplier services using other Suppliers and Producers. The `enterprise_storage` offers it's (generic) Supplier and Storage services using other Suppliers and Storages.
+Some enterprises implement their services in terms of these different enterprise types. 
+* The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. 
+* The `enterprise_shop` offers services for ordering items. It implements it's services by using services of Suppliers as well as of Producer enterprises. The `enterprise_shop` is itself a Supplier and could be seen as a generic Supplier.
+* The `enterprise_storage` offers services for both storing and retrieving items. It implements it's services by using services of Suppliers and Storages. The `enterprise_storage` is itself a Storage and Supplier as well and could be seen as the generic enterprise for these types.
+
+it's (generic) Supplier and Storage services using other Suppliers and Storages.
 
 ## Supplier
 For an enterprise to be a Supplier it needs to implement the following services:
