@@ -28,8 +28,8 @@ Typically a Site is used by an Enterprise.
 
 Examples of Sites
 * Silo (used by a Storage Enterprise)
-* Forest (used by a Forest Enterprise)
-* Alchemist Station (used by an Alchemist Enterprise)
+* Forest (used by a Wood Enterprise)
+* Factory Station (used by a Factory Enterprise)
 
 ## Assignment
 An Assignment is something that needs to be done within the global (distributed) minecraft world.
