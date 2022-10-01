@@ -7,6 +7,7 @@
 
 # naming and commenting conventions
 
+* see [this page]() for naming conventions of `enterprise`'s and it's services
 * URL & locators
 >* the variable name of a URL should end with `locator`
 >* a URL locating items should end with `itemsLocator`
