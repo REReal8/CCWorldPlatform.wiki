@@ -25,7 +25,7 @@ A sync service that is used in the projectDefinition should have this format:
        --
        -- Return value:
        --                      - (table)
-       --       success        - (boolean) whether the service was executed successfull
+       --       success        - (boolean) whether the service was executed successfully
        --       <other values> - (?) optional other values
 
        -- implementation
@@ -48,7 +48,7 @@ An async service that is used in the projectDefinition should have this format:
        --
        -- Async service return value (to callback):
        --                         - (table)
-       --         success         - (boolean) whether the service was executed successfull
+       --         success         - (boolean) whether the service was executed successfully
        --         <other values>  - (?) optional other values
        -- 
        -- Parameters
