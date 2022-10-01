@@ -1,13 +1,13 @@
 # To discuss 1-10-2022
 Possible discussion topics:
 ## Bring G up-to-date on developments in last 1.5 month by R.
+* design decisions/ guidelines & naming conventions
 * lots of new tests (in lots of new test files `t_xxx` with `xxx` typically being that of an enterprise `enterprise_xxx`)
 * URL's and URL types (see [decription on this wiki page](Uniform-Resource-Locators))
 * [resolving recipe chains](Factory-resolving-recipe-chains) as an introduction to generic item handling services (i.e. the `Item Service Provider` enterprise `enterprise_isp`) (which also is a good example on the usage of URL's)
 * [Suppliers, Storages and Producers](Suppliers,-Storages-and-Producers)
 * Additional new enterprises: `enterprise_turtle` and `enterprise_chests` (as examples of basic Suppliers and Storages and more)
 * assignment `metaData` conditions extended to require (need) a specific turtle to execute the assignment/ task.
-* design decisions/ guidelines & naming conventions
 * commenting conventions
 * improvements to enterprise_projects
 >* method StartProject_ASrv is now a proper service itself
