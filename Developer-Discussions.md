@@ -35,12 +35,15 @@ Possible discussion topics:
 ## (re)write `enterprise_storage` to (GC)
 * implement it as both a Supplier and Storage
 * have it be a relay to (multiple) other (more basic) Suppliers and Storages (i.e. `enterprise_turtle`, `enterprise_chests` and `enterprise_storage_silo`)
+* it should provide the publically available storages
 * user proper convention of Service arguments
 * use URL's
 
 ## (re)write `enterprise_storage_silo` to (GC)
-* rename it to enterprise_silo
+* rename it to enterprise_silos
+* make the enterprise similar to enterprise_chests in that it administers the silo's but doesn't own them (e.g. ownership of public silo's is in enterprise_storage)
 * (possibly) implement it using chests of `enterprise_chests`
+* if there are different silo types, maybe but them in a different file enterprise_silo_v1
 
 ## Further extend enterprise_projects
 * current projects are sort of defined as executing a sequence of projects steps.
@@ -57,6 +60,7 @@ Possible discussion topics:
 * see if we can make code less verbose, e.g. could we somehow combine function descriptions with input checks into one?
 * write `enterprise_shop` in terms of URL's (both for locating Hosts as Items)
 * extend coreassignment to handle metadata condition of a boolean function that take a table as input (R)
+* consider putting every version of a factory site (v0->vN) in a seperate file enterprise_factory_site_v0 etc
 * see all ToDo comments in code
 
 # Discussed 11-8-2022
