@@ -61,8 +61,10 @@ The service should have this format:
 _note: to be extended with full syntax including parameters and return values_
 
 
-# Supplier and Storage Enterprises Overview
-These are the currently foreseen enterprises offering these Supplier and Storage services:
+# Supplier and Storage Enterprises 
+
+## Overview
+These are the currently foreseen enterprises offering Supplier and Storage services:
 
 | Enterprise            | Supplier | Storage |
 | --------------------- |:--------:|:-------:|
@@ -73,7 +75,9 @@ These are the currently foreseen enterprises offering these Supplier and Storage
 | enterprise_factory    | yes      | no      |
 | _enterprise_wood_     | yes      | no      |
 
-Some enterprises implement their services in terms of these different enterprise types. 
+## Generic usage
+Some enterprises implement their services in terms of generic Supplier and Storage services:
+
 * The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. 
-* The `enterprise_shop` offers services for ordering items. It implements it's services by using services of Suppliers as well as of Producer enterprises. The `enterprise_shop` is itself a Supplier and could be seen as a generic Supplier.
+* The `enterprise_shop` offers services for ordering items. It implements it's services by using services of other Suppliers. The `enterprise_shop` is itself a Supplier and could be seen as a generic Supplier.
 * The `enterprise_storage` offers services for both storing and retrieving items. It implements it's services by using services of Storages and Suppliers . The `enterprise_storage` is itself a Storage (and Supplier) as well and could be seen as the generic enterprise for these types.
