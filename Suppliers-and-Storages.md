@@ -72,7 +72,25 @@ This sync services return the needs for a Storage to store specific items from a
 
 The service should have this format:
 
-_note: to be extended with full syntax including parameters and return values_
+    function NeedsTo_ProvideItemsTo_SSrv(serviceData)
+    --[[
+        This sync public service returns the needs for a Supplier to provide specific items to a Storage.
+        
+        Return value:
+                                            - (table)
+                success                     - (boolean) whether the service executed correctly
+                fuelNeed                    - (number) amount of fuel needed to provide items
+                ingredientsNeed             - (table) ingredients needed to provide items
+
+        Parameters:
+            serviceData                     - (table) data to the query
+                itemsLocator                - (URL) locating the items to provide
+                                                (the "base" component of the URL specifies the Supplier that should provide the items)
+                                                (the "query" component of the URL specifies the items to provide)
+                storageLocator              - (URL) locating the Storage where the items need to be delivered to
+
+                ingredientsSupplierLocator  - (URL) optionally locating another Supplier where needed ingredient items for the Supplier could be retrieved
+    --]]
 
 ### PutItemsFromTurtle_ASrv
 
