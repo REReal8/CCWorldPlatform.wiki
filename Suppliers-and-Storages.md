@@ -92,6 +92,16 @@ The service should have this format:
                 ingredientsSupplierLocator  - (URL) optionally locating another Supplier where needed ingredient items for the Supplier could be retrieved
     --]]
 
+        -- implementation
+
+        -- end
+        return {
+            success         = true,
+            fuelNeed        = fuelNeed,
+            ingredientsNeed = ingredientsNeed,
+        }
+    end
+
 ### PutItemsFromTurtle_ASrv
 
 The service should have this format:
