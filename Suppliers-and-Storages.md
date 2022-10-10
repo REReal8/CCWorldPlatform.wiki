@@ -48,8 +48,8 @@ The service should have this format:
         Parameters:
             serviceData                     - (table) data to the query
                 itemsLocator                - (URL) locating the items to provide
-                                                (the "base" component of the URL specifies the Supplier that should provide the items)
-                                                (the "query" component of the URL specifies the items to provide)
+                                                (the "base" component of the URL specifies the Supplier that provides the items)
+                                                (the "query" component of the URL specifies the items)
                 storageLocator              - (URL) locating the Storage where the items need to be delivered to
 
                 ingredientsSupplierLocator  - (URL) optionally locating another Supplier where needed ingredient items for the Supplier could be retrieved
