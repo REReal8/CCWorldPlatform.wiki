@@ -61,6 +61,22 @@ A Storage is an enterprise that offers services to store items.
 
 For an enterprise to be a Storage it needs to implement the following services:
 
+### NeedsTo_ProvideItemsTo_SSrv
+This sync services return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
+
+The service should have this format:
+
+_note: to be extended with full syntax including parameters and return values_
+
+
+### StoreItemsFrom_ASrv
+This async services stores items from a [Supplier](Suppliers-and-Storages#supplier).
+
+The service should have this format:
+
+
+_note: to be extended with full syntax including parameters and return values_
+
 ### PutItemsFromTurtle_ASrv
 
 The service should have this format:
