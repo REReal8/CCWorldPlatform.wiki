@@ -61,7 +61,7 @@ A Storage is an enterprise that offers services to store items.
 
 For an enterprise to be a Storage it needs to implement the following services:
 
-### NeedsTo_ProvideItemsTo_SSrv
+### NeedsTo_StoreItemsFrom_SSrv
 This sync services return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
 
 The service should have this format:
