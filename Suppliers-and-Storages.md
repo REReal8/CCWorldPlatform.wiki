@@ -106,6 +106,8 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | enterprise_chests     | yes      | yes     |
 | _enterprise_silo_     | yes      | yes     |
 
+note: the enterprises shown in _italic_ (e.g. _enterprise_mining_) are to be implemented.
+
 ## Generic usage
 Some enterprises implement their services in terms of generic Supplier and Storage services:
 
