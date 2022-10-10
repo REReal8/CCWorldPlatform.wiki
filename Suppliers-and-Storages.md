@@ -57,6 +57,8 @@ The service should have this format:
 _note: to be extended with full syntax including parameters and return values_        
 
 ## Storage
+A Storage is an enterprise that offers services to store items.
+
 For an enterprise to be a Storage it needs to implement the following services:
 
 ### PutItemsFromTurtle_ASrv
