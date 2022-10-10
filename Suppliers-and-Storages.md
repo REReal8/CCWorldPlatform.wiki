@@ -79,7 +79,30 @@ This sync public service provides the (current) world locations of items.
 
 The service should have this format:
 
-_note: to be extended with full syntax including parameters and return values_        
+    function GetItemsLocations_SSrv(serviceData)
+    --[[
+        This sync public service provides the current world locations of different items in a Supplier.
+
+        Return value:
+                                    - (table)
+                success             - (boolean) whether the service executed successfully
+                locations           - (table) with locations of the different items
+
+        Parameters:
+            serviceData             - (table) data about this service
+                itemsLocator        - (URL) locating the items for which to get the location
+                                        (the "base" component of the URL specifies the Supplier that provides the items)
+                                        (the "query" component of the URL specifies the items)
+    --]]
+
+        -- implementation
+
+        -- end
+        return {
+            success     = true,
+            locations   = locations,
+        }
+    end
 
 ## Storage
 A Storage is an enterprise that offers services to store items.
