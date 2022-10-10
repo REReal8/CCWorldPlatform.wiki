@@ -120,18 +120,20 @@ _note: to be extended with full syntax including parameters and return values_
 ## Overview
 These are the currently foreseen enterprises offering Supplier and Storage services:
 
-| Enterprise            | Supplier | Storage |
-| --------------------- |:--------:|:-------:|
-| enterprise_factory    | yes      | no      |
-| _enterprise_wood_     | yes      | no      |
-| _enterprise_mining_   | yes      | no      |
-| enterprise_shop       | yes      | no      |
-| _enterprise_storage_  | no       | yes     |
-| enterprise_turtle     | yes      | yes     |
-| _enterprise_hole_     | temp     | temp    |
-| enterprise_chests     | yes      | yes     |
-| _enterprise_silo_     | yes      | yes     |
-| enterprise_isp        | yes      | yes     |
+| Enterprise             | Supplier | Storage |
+| ---------------------  |:--------:|:-------:|
+| `enterprise_factory`   | yes      | no      |
+| _`enterprise_wood`_ *  | yes      | no      |
+| _`enterprise_mining`_  | yes      | no      |
+| `enterprise_shop`      | yes      | no      |
+| _`enterprise_storage`_ | no       | yes     |
+| `enterprise_turtle`    | yes      | yes     |
+| _`enterprise_hole`_    | temp     | temp    |
+| `enterprise_chests`    | yes      | yes     |
+| _`enterprise_silo`_    | yes      | yes     |
+| `enterprise_isp`       | yes      | yes     |
+
+*: currently partly implemented in `enterprise_colonization`
 
 note: the enterprises shown in _italic_ (e.g. _enterprise_mining_) are to be implemented.
 
