@@ -11,11 +11,13 @@ A Supplier is an enterprise that offers services to provide (supply) items.
 For an enterprise to be a Supplier it needs to implement the following services 
 
 ### Can_ProvideItems_QSrv          
-This query service answers the question whether the Supplier can (currently) provide multiple instances of a specific item.
+This query service answers the question whether the Supplier can currently provide multiple instances of a specific item. 
 
 The service should have this format:
 
         Can_ProvideItems_QSrv             - whether the Supplier can (currently) provide multiple instances of a specific item
+
+It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
 ### NeedsTo_ProvideItemsTo_SSrv
 This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages-#storage).
