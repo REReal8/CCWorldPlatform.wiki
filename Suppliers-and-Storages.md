@@ -104,7 +104,7 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | enterprise_shop       | yes      | no      |
 | _enterprise_storage_  | no       | yes     |
 | enterprise_turtle     | yes      | yes     |
-| _enterprise_hole_     | yes      | yes     |
+| _enterprise_hole_     | temp     | temp    |
 | enterprise_chests     | yes      | yes     |
 | _enterprise_silo_     | yes      | yes     |
 
