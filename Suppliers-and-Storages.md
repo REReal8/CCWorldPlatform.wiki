@@ -1,6 +1,6 @@
 **note: the concepts on this page are currently being developed**
 
-# Enterprises offering services for minecraft items
+# Types of Item Services
 Most enterprises offer services on minecraft items. 
 
 We identify two different type of item-service-offering enterprises; [Supplier](Suppliers-and-Storages#supplier)s and [Storage](Suppliers-and-Storages#storage)s.
