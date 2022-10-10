@@ -49,6 +49,13 @@ The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_        
 
+### GetItemsLocations_SSrv
+This sync public service provides the (current) world locations of items.
+
+The service should have this format:
+
+_note: to be extended with full syntax including parameters and return values_        
+
 ## Storage
 For an enterprise to be a Storage it needs to implement the following services:
 
@@ -60,6 +67,12 @@ The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_
 
+### GetStorageLocation_SSrv
+This sync public service provides the world location of a Storage.
+
+The service should have this format:
+
+_note: to be extended with full syntax including parameters and return values_     
 
 # Supplier and Storage Enterprises 
 
