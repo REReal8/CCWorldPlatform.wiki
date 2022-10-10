@@ -138,6 +138,6 @@ note: the enterprises shown in _italic_ (e.g. _enterprise_mining_) are to be imp
 ## Generic usage
 Some enterprises implement their services in terms of generic Supplier and Storage services:
 
-* The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. 
+* The `enterprise_isp` offers generic Supplier and Storage services by relaying them to the underlying Supplier or Storage based on the "base" component of a URL. 
 * The `enterprise_shop` offers services for ordering items. It implements it's services by using services of other Suppliers. The `enterprise_shop` is itself a Supplier and could be seen as a generic Supplier.
 * The `enterprise_storage` offers services for both storing and retrieving items. It implements it's services by using services of Storages and Suppliers . The `enterprise_storage` is itself a Storage (and Supplier) as well and could be seen as the generic enterprise for these types.
