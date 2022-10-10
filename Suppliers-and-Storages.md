@@ -98,6 +98,7 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | --------------------- |:--------:|:-------:|
 | enterprise_factory    | yes      | no      |
 | _enterprise_wood_     | yes      | no      |
+| _enterprise_mining_   | yes      | no      |
 | enterprise_shop       | yes      | no      |
 | _enterprise_storage_  | no       | yes     |
 | enterprise_turtle     | yes      | yes     |
