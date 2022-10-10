@@ -1,4 +1,4 @@
-**note: currently it is considered to revise these concepts by merging Suppliers and Producers into one. See [this page]() for the being developed signature.**
+**note: currently it is considered to revise these concepts by merging Suppliers and Producers into one. See [this page](Suppliers-and-Storages) for the being developed signature.**
 
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
