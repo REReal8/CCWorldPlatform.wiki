@@ -21,22 +21,21 @@ _note: to be extended with full syntax including parameters and return values_
 
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
-### NeedsTo_ProvideItemsTo_SSrv
-This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages#storage).
-
-The service should have this format:
-
-        NeedsTo_ProvideItemsTo_SSrv       - whether the Supplier can (currently) provide multiple instances of a specific item
-
-_note: to be extended with full syntax including parameters and return values_
-
-
 ### ProvideItemsTo_ASrv
 This async services provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages#storage) destination.
 
 The service should have this format:
 
         ProvideItemsTo_ASrv               - providing multiple instances of a specific item to a Storage destination
+
+_note: to be extended with full syntax including parameters and return values_
+
+### NeedsTo_ProvideItemsTo_SSrv
+This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages#storage).
+
+The service should have this format:
+
+        NeedsTo_ProvideItemsTo_SSrv       - whether the Supplier can (currently) provide multiple instances of a specific item
 
 _note: to be extended with full syntax including parameters and return values_
 
@@ -61,19 +60,17 @@ A Storage is an enterprise that offers services to store items.
 
 For an enterprise to be a Storage it needs to implement the following services:
 
-### NeedsTo_StoreItemsFrom_SSrv
-This sync services return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
-
-The service should have this format:
-
-_note: to be extended with full syntax including parameters and return values_
-
-
 ### StoreItemsFrom_ASrv
 This async services stores items from a [Supplier](Suppliers-and-Storages#supplier).
 
 The service should have this format:
 
+_note: to be extended with full syntax including parameters and return values_
+
+### NeedsTo_StoreItemsFrom_SSrv
+This sync services return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
+
+The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_
 
