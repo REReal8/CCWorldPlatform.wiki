@@ -51,17 +51,17 @@ For an enterprise to be a Storage it needs to implement the following services:
 
         PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
-# Item Host Overview
-These are the currently foreseen Item Hosts:
+# Supplier and Storage Enterprises Overview
+These are the currently foreseen enterprises offering these Supplier and Storage services:
 
-| Enterprise/ Item Host | Supplier | Storage | Producer | 
-| --------------------- |:--------:|:--------:|:--------:|
-| enterprise_turtle     | yes      | yes     | no       |
-| enterprise_chests     | yes      | yes     | no       |
-| _enterprise_storage_  | yes      | yes     | no       |
-| enterprise_shop       | yes      | no      | no       |
-| enterprise_factory    | no       | no      | yes      |
-| _enterprise_wood_     | no       | no      | yes      |
+| Enterprise            | Supplier | Storage |
+| --------------------- |:--------:|:-------:|
+| enterprise_turtle     | yes      | yes     |
+| enterprise_chests     | yes      | yes     |
+| _enterprise_storage_  | yes      | yes     |
+| enterprise_shop       | yes      | no      |
+| enterprise_factory    | yes      | no      |
+| _enterprise_wood_     | yes      | no      |
 
 Some enterprises implement their services in terms of these different enterprise types. 
 * The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. 
