@@ -131,6 +131,7 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | _enterprise_hole_     | temp     | temp    |
 | enterprise_chests     | yes      | yes     |
 | _enterprise_silo_     | yes      | yes     |
+| enterprise_isp        | yes      | yes     |
 
 note: the enterprises shown in _italic_ (e.g. _enterprise_mining_) are to be implemented.
 
