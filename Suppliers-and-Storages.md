@@ -3,7 +3,7 @@
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
 
-We identify two different type of item-service-offering enterprises; [Supplier](Suppliers-and-Storages#supplier)s and [Storage](Suppliers-and-Storages-#storage)s.
+We identify two different type of item-service-offering enterprises; [Supplier](Suppliers-and-Storages#supplier)s and [Storage](Suppliers-and-Storages#storage)s.
 
 ## Supplier 
 A Supplier is an enterprise that offers services to provide (supply) items. 
@@ -22,7 +22,7 @@ _note: to be extended with full syntax including parameters and return values_
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
 ### NeedsTo_ProvideItemsTo_SSrv
-This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages-#storage).
+This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages#storage).
 
 The service should have this format:
 
@@ -32,7 +32,7 @@ _note: to be extended with full syntax including parameters and return values_
 
 
 ### ProvideItemsTo_ASrv
-This async services provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages-#storage) destination.
+This async services provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages#storage) destination.
 
 The service should have this format:
 
