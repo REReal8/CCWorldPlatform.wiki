@@ -1,9 +1,9 @@
-**note: currently it is considered to revise these concepts by merging Suppliers and Producers into one. See [this page]() for the being developed signature.**
+**note: the concepts on this page are currently being developed**
 
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
 
-We identify 3 different type of item-service-offering enterprises; [Supplier](Suppliers,-Storages-and-Producers#supplier)s, [Storage](Suppliers,-Storages-and-Producers#storage)s and [Producer](Suppliers,-Storages-and-Producers#producer)s.
+We identify two different type of item-service-offering enterprises; [Supplier](Suppliers-and-Storages#supplier)s and [Storage](Suppliers-and-Storages-#storage)s.
 
 Some enterprises implement their services in terms of these different enterprise types. 
 * The `enterprise_isp` offers services to transport items from a generic Supplier to a generic Storage. 
@@ -13,10 +13,16 @@ Some enterprises implement their services in terms of these different enterprise
 it's (generic) Supplier and Storage services using other Suppliers and Storages.
 
 ## Supplier 
-For an enterprise to be a Supplier it currently needs to implement the following services:
+A Supplier is an enterprise that offers services to provide (supply) items. 
+
+For an enterprise to be a Supplier it needs to implement the following services:
+
+        CanProvide_QSrv             - whether the Supplier can (currently) provide multiple instances of a specific items
+        ProvideItemTo_ASrv          - providing multiple instances of a specific item and having them delivered at a certain item destination
 
         ItemsAvailableVia_SSrv      - providing if a set of items are available at the Supplier.
         GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
+        
 
 ## Storage
 For an enterprise to be a Store it needs to implement the following services:
@@ -24,7 +30,7 @@ For an enterprise to be a Store it needs to implement the following services:
         PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
 ## Producer
-For an enterprise to be a Producer it currently needs to implement the following services:
+For an enterprise to be a Producer it needs to implement the following services:
 
         CanProduce_QSrv             - whether the Producer can produce a specific item
         ProduceItem_ASrv            - producing multiple instances of a specific item and having them delivered at a certain item destination
