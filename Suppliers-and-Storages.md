@@ -75,7 +75,7 @@ The service should have this format:
 _note: to be extended with full syntax including parameters and return values_        
 
 ### GetItemsLocations_SSrv
-This sync public service provides the (current) world locations of items.
+This sync public service provides the (current) world locations of items. The service can be used to determine the distance between the items and another location. It is typically used to determine the fuelNeed to transport items from a Supplier to a Storage.
 
 The service should have this format:
 
