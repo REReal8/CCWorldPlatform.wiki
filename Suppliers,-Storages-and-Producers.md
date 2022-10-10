@@ -1,3 +1,5 @@
+**note: currently it is considered to revise these concepts by merging Suppliers and Producers into one. See [this page]() for the being developed signature.**
+
 # Enterprises offering services for minecraft items
 Most enterprises offer services on minecraft items. 
 
@@ -10,8 +12,8 @@ Some enterprises implement their services in terms of these different enterprise
 
 it's (generic) Supplier and Storage services using other Suppliers and Storages.
 
-## Supplier
-For an enterprise to be a Supplier it needs to implement the following services:
+## Supplier 
+For an enterprise to be a Supplier it currently needs to implement the following services:
 
         ItemsAvailableVia_SSrv      - providing if a set of items are available at the Supplier.
         GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
@@ -22,7 +24,7 @@ For an enterprise to be a Store it needs to implement the following services:
         PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
 ## Producer
-For an enterprise to be a Producer it needs to implement the following services:
+For an enterprise to be a Producer it currently needs to implement the following services:
 
         CanProduce_QSrv             - whether the Producer can produce a specific item
         ProduceItem_ASrv            - producing multiple instances of a specific item and having them delivered at a certain item destination
