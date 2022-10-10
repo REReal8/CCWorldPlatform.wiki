@@ -99,13 +99,13 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 
 | Enterprise            | Supplier | Storage |
 | --------------------- |:--------:|:-------:|
+| enterprise_factory    | yes      | no      |
+| _enterprise_wood_     | yes      | no      |
+| enterprise_shop       | yes      | no      |
+| _enterprise_storage_  | no       | yes     |
 | enterprise_turtle     | yes      | yes     |
 | enterprise_chests     | yes      | yes     |
 | _enterprise_silo_     | yes      | yes     |
-| _enterprise_storage_  | no       | yes     |
-| enterprise_shop       | yes      | no      |
-| enterprise_factory    | yes      | no      |
-| _enterprise_wood_     | yes      | no      |
 
 ## Generic usage
 Some enterprises implement their services in terms of generic Supplier and Storage services:
