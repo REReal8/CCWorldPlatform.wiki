@@ -17,6 +17,8 @@ The service should have this format:
 
         Can_ProvideItems_QSrv             - whether the Supplier can (currently) provide multiple instances of a specific item
 
+_note: to be extended with full syntax including parameters and return values_
+
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
 ### NeedsTo_ProvideItemsTo_SSrv
@@ -26,6 +28,8 @@ The service should have this format:
 
         NeedsTo_ProvideItemsTo_SSrv       - whether the Supplier can (currently) provide multiple instances of a specific item
 
+_note: to be extended with full syntax including parameters and return values_
+
 
 ### ProvideItemsTo_ASrv
 This async services provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages-#storage) destination.
@@ -34,22 +38,28 @@ The service should have this format:
 
         ProvideItemsTo_ASrv               - providing multiple instances of a specific item to a Storage destination
 
+_note: to be extended with full syntax including parameters and return values_
 
+### GetItemsIntoTurtle_ASrv     
+This async service ensures a set of items are gathered in the Supplier and are transferred to the inventory of a turtle.
 
-### Old
+The service should have this format:
 
-        CanProduce_QSrv             - whether the Producer can produce a specific item
+        GetItemsIntoTurtle_ASrv           - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
 
-        ItemsAvailableVia_SSrv      - providing if a set of items are available at the Supplier.
-        GetItemsIntoTurtle_ASrv     - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
-        
+_note: to be extended with full syntax including parameters and return values_        
 
 ## Storage
 For an enterprise to be a Storage it needs to implement the following services:
 
 ### PutItemsFromTurtle_ASrv
 
+The service should have this format:
+
         PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
+
+_note: to be extended with full syntax including parameters and return values_
+
 
 # Supplier and Storage Enterprises Overview
 These are the currently foreseen enterprises offering these Supplier and Storage services:
