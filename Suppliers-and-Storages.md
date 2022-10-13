@@ -85,13 +85,13 @@ The service should have this format:
 _note: to be extended with full syntax including parameters and return values_
 
 ### GetItemsLocations_SSrv
-This sync public service provides the (current) world locations of items. The service can be used to determine the distance between the items and another location. It is typically used to determine the fuelNeed to transport items from a Supplier to a Storage.
+This sync public service provides the (current) world locations of items. The service can be used to determine the distance between the items and another location. It is typically used to determine the fuelNeed to transport items from one Supplier to another.
 
 The service should have this format:
 
     function GetItemsLocations_SSrv(serviceData)
     --[[
-        This sync public service provides the current world locations of different items in a Supplier.
+        This sync public service provides the current world locations of different items in a Storage.
 
         Return value:
                                     - (table)
@@ -101,7 +101,7 @@ The service should have this format:
         Parameters:
             serviceData             - (table) data about this service
                 itemsLocator        - (URL) locating the items for which to get the location
-                                        (the "base" component of the URL specifies the Supplier that provides the items)
+                                        (the "base" component of the URL specifies the Storage that provides the items)
                                         (the "query" component of the URL specifies the items)
     --]]
 
