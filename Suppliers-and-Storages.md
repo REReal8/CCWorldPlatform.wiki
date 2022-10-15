@@ -49,7 +49,7 @@ The service should have this format:
 where at some point the service should cause the call of the `callback` function with the requested return values.
 
 ### Can_ProvideItems_QSrv          
-This query service answers the question whether the Supplier can currently provide multiple instances of a specific item. 
+This query service answers the question whether the Supplier can provide specific items
 
 The service should have this format:
 
