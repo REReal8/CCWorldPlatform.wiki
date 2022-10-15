@@ -15,9 +15,46 @@ This async services provides multiple instances of a specific item to a [Storage
 
 The service should have this format:
 
-        ProvideItemsTo_ASrv               - providing multiple instances of a specific item to a Storage destination
+    function ProvideItemsTo_ASrv(serviceData, callback, callbackData)
+    --[[
+        This async public Supplier service provides specific items to a Storage.
 
-_note: to be extended with full syntax including parameters and return values_
+        Return value:
+            nil
+
+        Async service return value (to callback):
+                                            - (table)
+                success                     - (boolean) whether the service executed correctly
+                destinationItemsLocator     - (URL) locating the final Storage and the items that where transferred to it
+                                                (upon service succes the "host" component of this URL should be equal to storageLocator, and
+                                                the "query" should be equal to orderItems)
+
+        Parameters:
+            serviceData                     - (table) data for the service
+                itemsLocator                - (URL) locating the items to provide
+                                                (the "base" component of the URL specifies the Supplier that provides the items)
+                                                (the "query" component of the URL specifies the items)
+                storageLocator              - (URL) locating the Storage where the items need to be provided to
+                ingredientsSupplierLocator  - (URL) locating where the production ingredients can be retrieved
+                assignmentsPriorityKey      - (string) priorityKey that should be set for all assignments triggered by this service
+            callback                        - (string) name of function to call once service is ready
+            callbackData                    - (table) data to supply to callback function
+    ]]
+
+        -- check input
+
+        -- implementation
+
+        -- transfer using TransferItemsFromTo_ASrv
+        local transferData = {
+            sourceItemsLocator          = itemsLocator,
+            destinationStorageLocator   = storageLocator,
+            assignmentsPriorityKey      = assignmentsPriorityKey,
+        }
+        corelog.WriteToLog(">Transfer "..itemsLocator:getURI().." from Chest")
+        return enterprise_isp.TransferItemsFromTo_ASrv(transferData, callback, callbackData)
+    end
+
 
 ### Can_ProvideItems_QSrv          
 This query service answers the question whether the Supplier can currently provide multiple instances of a specific item. 
@@ -54,6 +91,7 @@ The service should have this format:
 
                 ingredientsSupplierLocator  - (URL) optionally locating another Supplier where needed ingredient items for the Supplier could be retrieved
     --]]
+        -- check input
 
         -- implementation
 
