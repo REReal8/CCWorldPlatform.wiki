@@ -53,9 +53,28 @@ This query service answers the question whether the Supplier can currently provi
 
 The service should have this format:
 
-        Can_ProvideItems_QSrv             - whether the Supplier can (currently) provide multiple instances of a specific item
+    function Can_ProvideItems_QSrv(serviceData)
+    --[[
+        This sync public query service answers the question if this Supplier can provide specific items.
+        
+        Return value:
+                                    - (table)
+                success             - (boolean) whether the answer to the question is true
 
-_note: to be extended with full syntax including parameters and return values_
+        Parameters:
+            serviceData             - (table) data to the query
+                itemName            - (string) name of item to provide
+    --]]
+
+        -- check input
+
+        -- implementation
+
+        -- end
+        return {
+            success         = true, -- or false if the items can not be returned
+        }
+    end
 
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
