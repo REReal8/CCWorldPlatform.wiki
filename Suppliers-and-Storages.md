@@ -44,17 +44,9 @@ The service should have this format:
         -- check input
 
         -- implementation
-
-        -- transfer using TransferItemsFromTo_ASrv
-        local transferData = {
-            sourceItemsLocator          = itemsLocator,
-            destinationStorageLocator   = storageLocator,
-            assignmentsPriorityKey      = assignmentsPriorityKey,
-        }
-        corelog.WriteToLog(">Transfer "..itemsLocator:getURI().." from Chest")
-        return enterprise_isp.TransferItemsFromTo_ASrv(transferData, callback, callbackData)
     end
 
+where at some point the service should cause the call of the `callback` function with the requested return values.
 
 ### Can_ProvideItems_QSrv          
 This query service answers the question whether the Supplier can currently provide multiple instances of a specific item. 
