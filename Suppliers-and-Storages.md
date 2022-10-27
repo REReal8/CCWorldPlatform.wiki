@@ -1,5 +1,3 @@
-**note: the concepts on this page are currently being developed**
-
 # Types of Item Services
 Most enterprises offer services on minecraft items. 
 
