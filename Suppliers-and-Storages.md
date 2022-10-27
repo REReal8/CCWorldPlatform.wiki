@@ -11,7 +11,7 @@ A Supplier is an enterprise that offers services to provide (supply) items.
 For an enterprise to be a Supplier it needs to implement the following services 
 
 ### ProvideItemsTo_ASrv
-This async services provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages#storage) destination.
+This async service provides multiple instances of a specific item to a [Storage](Suppliers-and-Storages#storage) destination.
 
 The service should have this format:
 
@@ -79,7 +79,7 @@ The service should have this format:
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
 ### NeedsTo_ProvideItemsTo_SSrv
-This sync services return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages#storage).
+This sync service return the needs for the Supplier to provide specific items to a [Storage](Suppliers-and-Storages#storage).
 
 The service should have this format:
 
@@ -119,17 +119,20 @@ A Storage is an enterprise that offers services to store items.
 
 For an enterprise to be a Storage it needs to implement the following services:
 
-### StoreItemsFrom_ASrv
-This async services stores items from a [Supplier](Suppliers-and-Storages#supplier).
+### GetItemsIntoTurtle_ASrv     
+This async service ensures a set of items are gathered in the Supplier and are transferred to the inventory of a turtle.
 
 The service should have this format:
 
-_note: to be extended with full syntax including parameters and return values_
+        GetItemsIntoTurtle_ASrv           - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
 
-### NeedsTo_StoreItemsFrom_SSrv
-This sync services return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
+_note: to be extended with full syntax including parameters and return values_        
+
+### PutItemsFromTurtle_ASrv
 
 The service should have this format:
+
+        PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
 _note: to be extended with full syntax including parameters and return values_
 
@@ -170,20 +173,22 @@ The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_     
 
-### GetItemsIntoTurtle_ASrv     
-This async service ensures a set of items are gathered in the Supplier and are transferred to the inventory of a turtle.
+### StoreItemsFrom_ASrv 
+
+_This service is considered for the future to make the Storage services more consistent with that of Suppliers. Possibly it will (partly) replace the current services `GetItemsIntoTurtle_ASrv` and `PutItemsFromTurtle_ASrv`. It is not yet implemented and also not a mandatory service for Storages (yet)._
+
+This async service stores items from a [Supplier](Suppliers-and-Storages#supplier).
 
 The service should have this format:
 
-        GetItemsIntoTurtle_ASrv           - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
+_note: to be extended with full syntax including parameters and return values_
 
-_note: to be extended with full syntax including parameters and return values_        
+### NeedsTo_StoreItemsFrom_SSrv
+_This service is considered for the future to make the Storage services more consistent with that of Suppliers. It is not yet implemented and also not a mandatory service for Storages (yet)._
 
-### PutItemsFromTurtle_ASrv
+This sync service return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
 
 The service should have this format:
-
-        PutItemsFromTurtle_ASrv     - ensuring a set of items are transferred from the inventory of a turtle to the Storage.
 
 _note: to be extended with full syntax including parameters and return values_
 
