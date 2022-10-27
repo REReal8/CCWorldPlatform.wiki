@@ -173,7 +173,7 @@ The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_     
 
-### StoreItemsFrom_ASrv 
+### _StoreItemsFrom_ASrv_
 
 _This service is considered for the future to make the Storage services more consistent with that of Suppliers. Possibly it will (partly) replace the current services `GetItemsIntoTurtle_ASrv` and `PutItemsFromTurtle_ASrv`. It is not yet implemented and also not a mandatory service for Storages (yet)._
 
@@ -183,7 +183,7 @@ The service should have this format:
 
 _note: to be extended with full syntax including parameters and return values_
 
-### NeedsTo_StoreItemsFrom_SSrv
+### _NeedsTo_StoreItemsFrom_SSrv_
 _This service is considered for the future to make the Storage services more consistent with that of Suppliers. It is not yet implemented and also not a mandatory service for Storages (yet)._
 
 This sync service return the needs for a Storage to store specific items from a [Supplier](Suppliers-and-Storages#supplier).
