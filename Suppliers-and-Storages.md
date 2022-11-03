@@ -122,7 +122,7 @@ This async service ensures a set of items are gathered in the Supplier and are t
 
 The service should have this format:
 
-        GetItemsIntoTurtle_ASrv           - ensuring a set of items are gathered in the Supplier and transferred to the inventory of a turtle.
+        GetItemsIntoTurtle_ASrv           - ensuring a set of items are gathered in the Storage and transferred to the inventory of a turtle.
 
 _note: to be extended with full syntax including parameters and return values_        
 
