@@ -198,7 +198,7 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | Enterprise             | Supplier | Storage |
 | ---------------------  |:--------:|:-------:|
 | `enterprise_factory`   | yes      | no      |
-| _`enterprise_wood`_ *  | yes      | no      |
+| `enterprise_forestry`  | yes      | no      |
 | _`enterprise_mining`_  | yes      | no      |
 | `enterprise_shop`      | yes      | no      |
 | _`enterprise_storage`_ | no       | yes     |
@@ -207,8 +207,6 @@ These are the currently foreseen enterprises offering Supplier and Storage servi
 | `enterprise_chests`    | yes      | yes     |
 | _`enterprise_silo`_    | yes      | yes     |
 | `enterprise_isp`       | yes      | yes     |
-
-*: currently partly implemented in `enterprise_colonization`
 
 note: the enterprises shown in _italic_ (e.g. _enterprise_mining_) are to be implemented.
 
