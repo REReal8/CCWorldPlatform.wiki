@@ -9,7 +9,7 @@ A Supplier is an enterprise that offers services to provide (supply) items.
 For an enterprise to be a Supplier it needs to implement the following services 
 
 ### ProvideItemsTo_ASrv
-This async service provides multiple instances of a specific item to an [ItemDepot](ItemSuppliers-and-ItemDepots-and-ItemStorages#storage) destination.
+This async service provides multiple instances of a specific item to an [ItemDepot](ItemSuppliers-and-ItemDepots-and-ItemStorages#itemdepot) destination.
 
 The service should have this format:
 
@@ -77,7 +77,7 @@ The service should have this format:
 It is envisioned that future implementations of this service temporarily (i.e. for a few ticks) reserves items for a `ProvideItemsTo_ASrv` service call. This could be implemented by this service returning a temporary `reservationKey` that is to be supplied by `ProvideItemsTo_ASrv`. 
 
 ### NeedsTo_ProvideItemsTo_SSrv
-This sync service return the needs for the Supplier to provide specific items to an [ItemDepot](ItemSuppliers-and-ItemDepots-and-ItemStorages#storage).
+This sync service return the needs for the Supplier to provide specific items to an [ItemDepot](ItemSuppliers-and-ItemDepots-and-ItemStorages#itemdepot).
 
 The service should have this format:
 
