@@ -4,7 +4,7 @@ Most enterprises offer services on minecraft items.
 We identify two different type of item-service-offering enterprises; [ItemSupplier](ItemSuppliers-and-ItemDepots-and-ItemStorages#itemsupplier)s and [ItemDepot](ItemSuppliers-and-ItemDepots-and-ItemStorages#itemdepot)s.
 
 ## ItemSupplier
-An ItemSupplieris an enterprise that offers services to provide (supply) items. 
+An ItemSupplier is an enterprise that offers services to provide (supply) items. 
 
 For an enterprise to be an ItemSupplier it needs to implement the following services 
 
