@@ -118,7 +118,7 @@ An ItemDepot is an enterprise that offers services to store items.
 For an enterprise to be an ItemDepot it needs to implement the following services:
 
 ### GetItemsIntoTurtle_ASrv     
-This async service ensures a set of items are gathered in the ItemSupplier and are transferred to the inventory of a turtle.
+This async service ensures a set of items are gathered in the ItemDepot and are transferred to the inventory of a turtle.
 
 The service should have this format:
 
